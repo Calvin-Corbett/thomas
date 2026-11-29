@@ -68,6 +68,7 @@ _REDIRECTS = frozenset({301, 302, 303, 307, 308})
 _TEXT_TYPES = frozenset({"application/json", "application/xml", "application/xhtml+xml"})
 _NAT64 = (ipaddress.ip_network("64:ff9b::/96"), ipaddress.ip_network("64:ff9b:1::/48"))
 _TLS = ssl.create_default_context()
+_TLS.minimum_version = ssl.TLSVersion.TLSv1_2  # the default on 3.10+; stated so no older floor can creep in
 
 log = logging.getLogger("thomas.search_broker")
 
@@ -279,7 +280,8 @@ def _unwrapped(url: str) -> str:
         parts = urlsplit(url)
     except ValueError:
         return ""
-    if parts.netloc.lower().endswith("duckduckgo.com") and parts.path.startswith("/l/"):
+    host = (parts.hostname or "").lower()
+    if (host == "duckduckgo.com" or host.endswith(".duckduckgo.com")) and parts.path.startswith("/l/"):
         return parse_qs(parts.query).get("uddg", [""])[0]
     return url
 

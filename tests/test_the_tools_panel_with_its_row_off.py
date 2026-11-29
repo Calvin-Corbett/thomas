@@ -24,7 +24,8 @@ from typing import Any
 from urllib.parse import urlparse
 
 import pytest
-from playwright.sync_api import TimeoutError as PlaywrightTimeout
+
+PlaywrightTimeout = pytest.importorskip("playwright.sync_api").TimeoutError
 
 from tests.click_past_easy_setup import click_past_easy_setup, close_easy_setup
 from tests.row_page_fixture import _settings, serving

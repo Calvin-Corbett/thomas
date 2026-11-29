@@ -59,6 +59,8 @@ server = [
     "pypdf>=6.0,<7",
     "python-docx>=1.0",
     "Pillow>=10.0",
+    # Process checks for restart, Autopilot and the git lock (thomas/server/app_lifecycle.py, green_git_lock.py).
+    "psutil>=7.0",
     # Thomas's own live listening (thomas/server/voice_ears.py). Apache-2.0; the model it runs is not in this repo.
     "sherpa-onnx==1.13.6",
 ]
