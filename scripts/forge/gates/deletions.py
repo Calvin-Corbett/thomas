@@ -161,9 +161,8 @@ def run(argv: list[str] | None = None) -> int:
     protected = [p for p in affected if any(p.startswith(prefix) for prefix in PROTECTED_PREFIXES)]
     approved_paths, record_errors = _load_deletion_records(repo_root / "docs" / "deletions")
 
-    # The owner retired deletion records on 2026-08-12: "we don't need to be
-    # tracking deletions -- just delete the shit if it's not meant to be on
-    # GitHub because it's internal dev work." Everything in this repo is his own
+    # You retired deletion records on 2026-08-12: internal dev work that is not
+    # meant to be on GitHub can simply be deleted, without tracking. Everything in this repo is your own
     # test material, and a separate docs/deletions/ folder of JSON paperwork was
     # ceremony around removing it.
     #

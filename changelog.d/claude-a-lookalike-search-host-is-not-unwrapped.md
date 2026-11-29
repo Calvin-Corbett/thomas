@@ -1,0 +1,3 @@
+### Security
+
+- **The cage's search broker unwraps only DuckDuckGo's own redirect links.** It turned any `/l/?uddg=` link whose host *ended in* `duckduckgo.com` into the page it pointed at, so a look-alike host such as `evilduckduckgo.com` could have its link treated as DuckDuckGo's. The check now reads the URL's host and accepts `duckduckgo.com` and its subdomains only. The broker's TLS context also states its TLS 1.2 floor, the default on Python 3.10 and later, so an older floor cannot creep in. Found by CodeQL on the release pull request. (`scripts/cage/search_broker.py`, `tests/test_a_lookalike_search_host_is_not_unwrapped.py`)

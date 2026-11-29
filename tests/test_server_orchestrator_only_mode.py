@@ -78,7 +78,7 @@ class TestServerOrchestratorOnlyMode(AioHTTPTestCase):
     async def _post(self, payload: dict[str, Any]):
         _FakeBrain.calls = []
         with (
-            patch("thomas.server.routes.chat_v2.OrchestratorBrain", _FakeBrain),
+            patch("thomas.server.routes.chat_v2_support.OrchestratorBrain", _FakeBrain),
             patch("thomas.server.routes.chat_v2.start_background_delegation", _no_background_delegation),
         ):
             return await self.client.post("/api/chat", json=payload)
@@ -101,6 +101,11 @@ class TestServerOrchestratorOnlyMode(AioHTTPTestCase):
         self.assertEqual(_FakeBrain.calls[0].get("mode"), "max")
 
     async def test_l4_task_request_keeps_autonomy_on_the_v2_brain(self):
+        # Full autonomy counts only after your approval; with it granted, the level reaches the brain.
+        from thomas.server import dial_elevation
+
+        dial_elevation.approve("autonomy", 4, authorize=lambda *_a: True)
+        self.addCleanup(dial_elevation.reset_grants)
         resp = await self._post(
             {
                 "profile": "local",

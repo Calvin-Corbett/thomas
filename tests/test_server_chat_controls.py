@@ -64,7 +64,7 @@ class TestServerStructuredChatControls(AioHTTPTestCase):
     async def _post_with_fake_brain(self, payload: dict[str, Any]) -> list[dict[str, Any]]:
         _FakeBrain.calls = []
         with (
-            patch("thomas.server.routes.chat_v2.OrchestratorBrain", _FakeBrain),
+            patch("thomas.server.routes.chat_v2_support.OrchestratorBrain", _FakeBrain),
             patch("thomas.server.routes.chat_v2.start_background_delegation", _no_background_delegation),
         ):
             response = await self.client.post("/api/chat", json=payload)
@@ -88,6 +88,11 @@ class TestServerStructuredChatControls(AioHTTPTestCase):
         self.assertTrue(any(event.get("type") == "text" and event.get("text") == "MODEL_OWNED_OK" for event in events))
 
     async def test_structured_mode_and_autonomy_fields_control_runtime(self):
+        # Full autonomy counts only after your approval; with it granted, the requested level reaches the run.
+        from thomas.server import dial_elevation
+
+        dial_elevation.approve("autonomy", 4, authorize=lambda *_a: True)
+        self.addCleanup(dial_elevation.reset_grants)
         events = await self._post_with_fake_brain(
             {
                 "profile": "local",
@@ -122,6 +127,15 @@ class TestServerStructuredChatControls(AioHTTPTestCase):
 
         self.assertEqual(response.status, 400)
         self.assertIn("unknown profile", await response.text())
+
+    async def test_an_unapproved_full_autonomy_request_runs_at_the_capped_level(self):
+        from thomas.server import dial_elevation
+
+        dial_elevation.reset_grants()
+        await self._post_with_fake_brain(
+            {"profile": "local", "mode": "batch", "autonomy_level": 4, "text": "run the supplied task"}
+        )
+        self.assertEqual(_FakeBrain.calls[0].get("autonomy_level"), 3)
 
 
 if __name__ == "__main__":

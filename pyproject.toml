@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "thomas-ai"
 # Release 0.19.0: security-reviewed local Chat, Code, and Work lifecycle checkpoint (2026-07-18).
-version = "0.19.37"
+version = "0.19.52"
 description = "Autonomous AI execution platform for local and remote deployments"
 readme = "README.md"
 license = {text = "MIT"}
@@ -50,7 +50,7 @@ train = ["numpy>=1.26", "scikit-learn>=1.4"]
 science = ["scipy>=1.14"]
 travel = ["pytz>=2024.1"]
 server = [
-    "aiohttp==3.13.5",
+    "aiohttp==3.14.5",
     "fastapi>=0.115",
     "python-multipart>=0.0.20",
     "sqlalchemy>=2.0",
@@ -59,6 +59,10 @@ server = [
     "pypdf>=6.0,<7",
     "python-docx>=1.0",
     "Pillow>=10.0",
+    # Process checks for restart, Autopilot and the git lock (thomas/server/app_lifecycle.py, green_git_lock.py).
+    "psutil>=7.0",
+    # Thomas's own live listening (thomas/server/voice_ears.py). Apache-2.0; the model it runs is not in this repo.
+    "sherpa-onnx==1.13.6",
 ]
 mcp = ["mcp>=1.0"]
 telegram = ["python-telegram-bot>=21.0"]
@@ -106,7 +110,7 @@ exclude = [
 ]
 
 [tool.setuptools.package-data]
-"thomas" = ["server/web/*", "server/web/**/*", "autonomy/ui/*", "companion/policy_profiles/*.json"]
+"thomas" = ["server/web/*", "server/web/**/*", "server/tool_manifests/*.toml", "autonomy/ui/*", "companion/policy_profiles/*.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
