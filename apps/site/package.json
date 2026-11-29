@@ -18,10 +18,10 @@
     "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
   },
   "dependencies": {
-    "@opennextjs/cloudflare": "^1.19.11",
+    "@opennextjs/cloudflare": "^1.20.16",
     "@splinetool/viewer": "1.10.10",
     "gsap": "^3.14.2",
-    "next": "^16.2.6",
+    "next": "^16.4.6",
     "postgres": "^3.4.5",
     "react": "19.0.0",
     "react-dom": "19.0.0"
@@ -35,6 +35,7 @@
     "wrangler": "^4.67.0"
   },
   "overrides": {
-    "postcss": "8.5.15"
+    "glob": "14.0.4",
+    "postcss": "8.5.32"
   }
 }

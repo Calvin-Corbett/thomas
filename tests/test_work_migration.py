@@ -7,13 +7,13 @@ from thomas.work import WorkStore
 
 
 def test_work_store_reads_runtime_workforce_and_user_work_apps(tmp_path: Path) -> None:
-    runtime_apps = tmp_path / "legacy-runtime" / "freedom-transit"
+    runtime_apps = tmp_path / "legacy-runtime" / "acme-hauling"
     runtime_apps.mkdir(parents=True)
     (runtime_apps / "spec.json").write_text(
         json.dumps(
             {
-                "app_id": "freedom-transit",
-                "name": "Example Logistics",
+                "app_id": "acme-hauling",
+                "name": "Acme Hauling",
                 "goal": "Operate freight dispatch",
                 "connector_grants": [
                     {
@@ -75,9 +75,9 @@ def test_work_store_reads_runtime_workforce_and_user_work_apps(tmp_path: Path) -
         user_work_apps_path=user_work_apps,
     )
 
-    transit = store.get_app("freedom-transit")
-    load_job = store.get_job("freedom-transit", "load-monitor")
-    migrated_automation = store.get_job("freedom-transit", "morning-brief")["automations"][0]
+    transit = store.get_app("acme-hauling")
+    load_job = store.get_job("acme-hauling", "load-monitor")
+    migrated_automation = store.get_job("acme-hauling", "morning-brief")["automations"][0]
     assert transit["goal"] == "Operate freight dispatch"
     assert transit["onboarding"]["phase"] == "ready"
     assert load_job["goal"] == "Monitor open loads"

@@ -1,0 +1,5 @@
+### Security
+
+- **Your public website now builds on Next.js 16.4.6 and OpenNext for Cloudflare 1.20.16, and `npm audit` there reports no known vulnerabilities.** Before this, 83 Dependabot alerts were open on `apps/site`, two of them critical (Next.js and `proxy-addr`). The old `postcss` override was itself pinning a vulnerable version; it now pins 8.5.32. `glob` is overridden to 14.0.4 because OpenNext's own releases still ask for `glob` 13 and 10, which have no fixed release. Both `npm run typecheck` and `npm run build` pass, and so does the OpenNext Cloudflare build.
+- **Your desktop app is pinned to Electron 43.8.8 (Chromium 150.0.7871.250), up from 43.4.1.** That clears all 28 desktop alerts: nine Electron advisories plus the `undici` copy Electron downloads with, and `js-yaml` through `electron-updater` 6.8.12. This is a patch release on the same major version, so none of the APIs the app calls changed.
+- **The Discord bridge now uses discord.js 14.28.1 and no longer overrides `undici`.** The override had held `undici` at 6.24.1, below every fix. discord.js now requires a fixed `undici` itself, so the bridge gets 6.29.1. All 69 bridge tests pass.

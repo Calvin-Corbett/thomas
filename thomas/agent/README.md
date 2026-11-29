@@ -8,24 +8,6 @@ This module handles everything between "user sent a message" and "response sent 
 It contains the agent loop, routing, tools, memory integration, and the dispatch-first
 chat architecture.
 
-## Key Concept: Monolith Source Loader
-
-Several files here (loop.py, etc.) are **loader stubs**, not real code:
-
-```python
-# loop.py is actually assembled from:
-load_monolith_source(
-    base_path=Path(__file__),
-    part_files=("loop_part01.py", "loop_part02.py", "loop_part03.py"),
-    namespace=globals(),
-)
-```
-
-**If you can't find a function in loop.py, check loop_part01.py, loop_part02.py, or loop_part03.py.**
-
-This pattern exists because some files got too large and were split. The loader
-reassembles them at import time. It's confusing but stable — don't try to refactor it.
-
 ## File Map (read in this order)
 
 ### 1. Dispatch Layer (start here for chat)
@@ -38,11 +20,8 @@ reassembles them at import time. It's confusing but stable — don't try to refa
 ### 2. Agent Loop (execution engine)
 | File | What It Does |
 |------|-------------|
-| `loop.py` | Loader stub — assembles from loop_part01/02/03 |
+| `loop.py` | Agent loop entry point |
 | `loop_core.py` | AgentLoop class, init, system prompt building, message management |
-| `loop_part01.py` | Imports, tool selection, memory retrieval |
-| `loop_part02.py` | AgentLoop class extension, tool execution, memory policy |
-| `loop_part03.py` | Main run() loop, streaming, iteration, token management |
 | `loop_planning.py` | Clarification detection, response sanitization, nudging |
 | `loop_streaming.py` | Memory integration, library retrieval, token reports |
 | `loop_tools.py` | Tool selection and execution |
@@ -60,7 +39,6 @@ reassembles them at import time. It's confusing but stable — don't try to refa
 | File | What It Does |
 |------|-------------|
 | `swarm.py` | IN-PROCESS async task graph orchestrator (NOT workboard swarm) |
-| `worker_pool.py` | PLACEHOLDER — not implemented, may be removed |
 
 ### 5. Safety & Policy
 | File | What It Does |
