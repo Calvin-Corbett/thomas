@@ -17,3 +17,5 @@ docs/HANDOFF_CALVIN_2026-08-14.md | a personal handoff note to you from an agent
 docs/KNOWN_ISSUES.md | the development branch's internal issue log; public issues belong in GitHub Issues
 docs/ops/NEXT_AGENT_HANDOFF.md | agent-to-agent handoff notes for the development branch
 docs/ops/agent_handoff_log.md | the agents' internal handoff log
+build/ | setuptools output from a local install; it copies every package file, private ones included, so it never ships
+dist/ | built wheels and archives from a local install, not source

@@ -252,3 +252,6 @@ _*.log
 
 # PowerShell module cache written into the checkout by mistake
 Microsoft/
+
+# setuptools output from a non-editable install (pip install ".[server]")
+build/
