@@ -249,3 +249,6 @@ indices/**/*.db-shm
 indices/**/*.db-wal
 thomas_test_report_*.md
 _*.log
+
+# PowerShell module cache written into the checkout by mistake
+Microsoft/

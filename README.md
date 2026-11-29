@@ -158,9 +158,7 @@ Canonical router doc: [`docs/ai/AGENT_ROUTER.md`](docs/ai/AGENT_ROUTER.md).
 2. Read [`GUARDRAILS.md`](GUARDRAILS.md) (immutable project rules)
 3. Read the module-level `GUARDRAILS.md` in whatever directory you're modifying (if one exists)
 4. Check `agent_safety.toml` for protected files, forbidden patterns, circular-import rules
-5. Check the planning board: [`plans/thomas/WORKBOARD.md`](plans/thomas/WORKBOARD.md)
 
-**Planning & coordination:** the board is `plans/thomas/WORKBOARD.md`; the planning hub is `plans/thomas/README.md`; repo structure is `docs/REPO_STRUCTURE_PROTOCOL.md`; the task ecosystem protocol is `docs/ops/TASK_ECOSYSTEM_PROTOCOL.md`. Active plans go in `plans/thomas/` (`tasks/`, `problems/`), enforced by a gate.
 
 **Branch awareness (required):** before creating any new file or feature, check for existing work on other branches:
 
