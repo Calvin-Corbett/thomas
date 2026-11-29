@@ -67,7 +67,7 @@ Iframes were never a candidate: `wellsfargo.com` answers
 `X-Frame-Options: SAMEORIGIN`, and so does every search engine worth using,
 so a framed "browser" shows blank pages for most of the real web.
 
-Pinned: **Electron 43.8.8** (Chromium 150.0.7871.250). Every dependency is
+Pinned: **Electron 43.8.13** (Chromium 150.0.7871.250). Every dependency is
 MIT, ISC, BSD-2, Apache-2.0, Python-2.0 or BlueOak — no GPL or AGPL code is
 in this repo, and none may be added.
 

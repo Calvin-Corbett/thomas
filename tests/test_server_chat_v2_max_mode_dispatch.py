@@ -30,6 +30,7 @@ class TestServerChatV2MaxModeDispatch(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         events = _parse_ndjson(await resp.text())
         event_types = [str(evt.get("type") or "") for evt in events]
         # No regex-driven auto-launch: dispatch is the model's call via send_task.
@@ -70,6 +71,7 @@ class TestServerChatV2MaxModeDispatch(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         events = _parse_ndjson(await resp.text())
         event_types = [str(evt.get("type") or "") for evt in events]
         self.assertNotIn("delegation_started", event_types)
@@ -97,6 +99,7 @@ class TestServerChatV2MaxModeDispatch(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         events = _parse_ndjson(await resp.text())
         event_types = [str(evt.get("type") or "") for evt in events]
         self.assertNotIn("delegation_started", event_types)
@@ -124,6 +127,7 @@ class TestServerChatV2MaxModeDispatch(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         self.assertEqual(_FakeDelegationStarter.calls, [])
         self.assertEqual(len(_FakeBrain.calls), 1)
         self.assertNotIn("dispatch_actionable", _FakeBrain.calls[0])
@@ -146,6 +150,7 @@ class TestServerChatV2MaxModeDispatch(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         events = _parse_ndjson(await resp.text())
         event_types = [str(evt.get("type") or "") for evt in events]
         self.assertNotIn("delegation_started", event_types)
@@ -171,6 +176,7 @@ class TestServerChatV2MaxModeDispatch(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         events = _parse_ndjson(await resp.text())
         event_types = [str(evt.get("type") or "") for evt in events]
         self.assertNotIn("delegation_started", event_types)
@@ -200,6 +206,7 @@ class TestServerChatV2MaxModeDispatch(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         events = _parse_ndjson(await resp.text())
         event_types = [str(evt.get("type") or "") for evt in events]
         self.assertNotIn("delegation_started", event_types)
@@ -226,6 +233,7 @@ class TestServerChatV2MaxModeDispatch(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         events = _parse_ndjson(await resp.text())
         self.assertNotIn("delegation_started", [str(event.get("type") or "") for event in events])
         reply_text = "".join(str(event.get("text") or "") for event in events if event.get("type") == "text")
@@ -254,6 +262,7 @@ class TestServerChatV2MaxModeDispatch(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         self.assertEqual(len(_FakeBrain.calls), 1)
         self.assertEqual(_FakeDelegationStarter.calls, [])
 
@@ -278,6 +287,7 @@ class TestServerChatV2MaxModeDispatch(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         self.assertEqual(_FakeDelegationStarter.calls, [])
         self.assertEqual(len(_FakeBrain.calls), 1)
 

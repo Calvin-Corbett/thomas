@@ -44,6 +44,7 @@ class TestServerChatV2MaxMode(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         events = _parse_ndjson(await resp.text())
         self.assertTrue(events)
         self.assertIn("application/x-ndjson", str(resp.headers.get("Content-Type") or ""))
@@ -74,6 +75,7 @@ class TestServerChatV2MaxMode(support.ChatV2MaxModeCase):
         ):
             resp = await self.client.get("/api/v2/chat/session/sess-delegations/delegations")
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         payload = await resp.json()
         delegations = payload.get("delegations") or []
         self.assertEqual(str(payload.get("session_id") or ""), "sess-delegations")
@@ -97,6 +99,7 @@ class TestServerChatV2MaxMode(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         events = _parse_ndjson(await resp.text())
         self.assertEqual(resp.headers.get("X-Thomas-Chat-Engine"), "v2")
         self.assertEqual(resp.headers.get("Deprecation"), "true")
@@ -119,6 +122,7 @@ class TestServerChatV2MaxMode(support.ChatV2MaxModeCase):
                 )
 
             self.assertEqual(resp.status, 200)
+            await resp.read()  # the streamed reply finishes before its effects are checked
             events = _parse_ndjson(await resp.text())
             migrated = [event for event in events if event.get("type") == "mode_migrated"]
             self.assertEqual(len(migrated), 1)
@@ -142,6 +146,7 @@ class TestServerChatV2MaxMode(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         payload = await resp.json()
         self.assertTrue(payload.get("ok"))
         self.assertEqual(str(payload.get("text") or ""), "hello from mic")
@@ -191,6 +196,7 @@ class TestServerChatV2MaxMode(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         self.assertEqual(len(_FakeBrain.calls), 1)
         visible_prompt = str(_FakeBrain.calls[0].get("prompt") or "")
         self.assertEqual(visible_prompt, prompt)
@@ -236,6 +242,7 @@ class TestServerChatV2MaxMode(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         self.assertEqual(len(_FakeBrain.calls), 1)
         prompt = str(_FakeBrain.calls[0].get("prompt") or "")
         images = _FakeBrain.calls[0].get("images") or []
@@ -258,6 +265,7 @@ class TestServerChatV2MaxMode(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         self.assertEqual(len(_FakeBrain.calls), 1)
 
     async def test_launcher_is_not_called_without_structured_model_dispatch(self):
@@ -282,6 +290,7 @@ class TestServerChatV2MaxMode(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         events = _parse_ndjson(await resp.text())
         failure_events = [evt for evt in events if evt.get("type") == "delegation_failed"]
         self.assertEqual(failure_events, [])
@@ -300,6 +309,7 @@ class TestServerChatV2MaxMode(support.ChatV2MaxModeCase):
             )
 
         self.assertEqual(resp.status, 200)
+        await resp.read()  # the streamed reply finishes before its effects are checked
         events = _parse_ndjson(await resp.text())
         error_events = [evt for evt in events if evt.get("type") == "error"]
         self.assertEqual(len(error_events), 1)

@@ -20,7 +20,7 @@ Around the lanes sits a browser: Chrome-style tabs, an omnibox, back and forward
 
 **Redesign** is how Thomas changes himself. Point at anything on the screen, from a button to a whole panel, and tell Thomas what you want. A visual change (colour, size, wording, position) applies at once as an overlay your browser keeps, with undo. A change that needs code becomes a Build run on Thomas's own source, fenced off from files other agents hold, verified like any other build. Press Ctrl+Shift and release it and the page enters **UI Edit Mode**: every region gets a handle, so you can move it, resize it eight ways, edit it from the keyboard with snapping and guides, lock it, undo and redo, and save or cancel; the layout is kept per device.
 
-**Praxis** is the standards layer. Every agent that works on Thomas, human or model, claims the files it will touch on a shared board, binds a session before it can change anything, commits through a tool that runs the whole gate stack, and is held to the same honesty rules as the product: a claim is evidence or it is not a claim, a closed problem has a practice or an owned expiring risk, a dead branch has a grave, an owner-only action arrives as a Windows Hello tap. Thirty-four pre-commit hooks stand behind it, including one that refuses a commit importing a module git does not track. This is what private engineering teams do for themselves; Thomas ships it for everyone and uses it on its own AI.
+**Praxis** is the standards layer. Every agent that works on Thomas, human or model, claims the files it will touch on a shared board, binds a session before it can change anything, commits through a tool that runs the whole gate stack, and is held to the same honesty rules as the product: a claim is evidence or it is not a claim, a closed problem has a practice or an owned expiring risk, a dead branch has a grave, an owner-only action arrives as a Windows Hello tap. Thirty-five git hooks stand behind it, including one that refuses a commit importing a module git does not track. This is what private engineering teams do for themselves; Thomas ships it for everyone and uses it on its own AI.
 
 Thomas is honest by construction. A reply with no evidence is never "done". A receipt says what a turn cost, or that the model server reported nothing. A run that fails says so, and the record keeps what it did produce. When the harness cannot verify something, it says it could not, rather than presenting a guess as a result.
 
@@ -76,7 +76,7 @@ Grouped by lane. Every item names something that exists in this tree and is reac
 
 ### Under the hood
 
-- **Coordination board.** Every agent working in this repository claims files on `plans/thomas/WORKBOARD.md`, binds a session before any mutation, and lands through a commit tool that runs the whole gate stack; 34 pre-commit hooks stand behind it, including one that refuses a commit importing a module git does not track.
+- **Coordination board.** Every agent working in this repository claims files on `plans/thomas/WORKBOARD.md`, binds a session before any mutation, and lands through a commit tool that runs the whole gate stack; 35 git hooks stand behind it, including one that refuses a commit importing a module git does not track.
 - **Verification.** A separate evaluator judges a Build against its contract; a monolith guard, an exception-handler gate, a changelog gate and an enforcement-integrity manifest stop the usual ways a codebase rots.
 - **Observability.** Runs are persisted and replayable (`/api/runs/{id}/events`, replay seek and step), with secrets redacted; a task ledger tracks chat to in-progress to complete.
 - **Self-update.** Doppelganger blue/green upgrades with rollback; Evolve runs let Thomas change its own code under the same fence and verification as any other build.
@@ -217,7 +217,7 @@ Development happens on a private `dev` branch with the coordination board and th
 
 - `scripts/forge/gates/public_repo_leak_guard.py` blocks any push that re-introduces internal-only patterns
 - `.github/workflows/github-publish-safety.yml` runs the publish gates server-side
-- `.github/workflows/robustness-gates.yml` runs a fixed smoke list of eleven test files (the `smoke-matrix` job), module audits and repo hygiene; `.github/workflows/full-suite.yml` runs the whole suite (~13,000 tests) weekly and on demand and keeps the report as an artifact
+- `.github/workflows/robustness-gates.yml` runs a fixed smoke list of eleven test files (the `smoke-matrix` job), module audits and repo hygiene; `.github/workflows/full-suite.yml` runs the whole suite (about 22,500 tests) weekly and on demand and keeps the report as an artifact
 - `changelog.d/` holds one changelog fragment per agent per change; `scripts/forge/changelog_fragments.py compile --version X.Y.Z` folds them into `CHANGELOG.md` at release, so no two agents edit one file
 - `.github/workflows/publish.yml` builds to PyPI only when a version tag is pushed
 
