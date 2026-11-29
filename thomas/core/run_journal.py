@@ -24,7 +24,7 @@ Only one instance/process may own a run. Overlapping ``run_step`` calls on that 
 POSIX directory entries are synced before work; Windows syncs file contents but skips directory fsync, which its
 CRT does not support. Power-loss durability of new Windows pathnames is not guaranteed here.
 
-Spec: docs/superpowers/specs/2026-11-04-durable-thomas-design.md section 1.
+Spec: the design notes
 """
 
 from __future__ import annotations

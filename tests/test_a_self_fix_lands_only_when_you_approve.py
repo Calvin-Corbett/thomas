@@ -1,6 +1,6 @@
 """A self-fix reaches the running Thomas only through your approval, and exactly as shown.
 
-Project 3 of docs/superpowers/specs/2026-09-22-trusted-self-change-design.md. A
+Project 3 of the design notes A
 self-fix made in green arrives in the commit-master inbox; the promoter, which
 runs as you, re-derives it without executing any of it, asks you on cards worded
 by the pinned catalogue, and only then moves ``dev`` and the running copy.

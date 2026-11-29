@@ -1,6 +1,6 @@
 """A branch is a claim that expires -- an anonymous fork stops being free.
 
-Plan: docs/superpowers/plans/2026-08-27-branch-equilibrium.md, Task 2.
+Plan: the design notes, Task 2.
 
 Contracts pinned here:
   1. claim CRUD round-trips (record/get/is_expired, the None-on-missing house

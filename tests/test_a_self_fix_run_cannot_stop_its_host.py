@@ -36,7 +36,7 @@ _REAL_KILL = os.kill
 SHELL_RUNNER = f'"{ROOT / ".venv" / "Scripts" / "pythonw.exe"}" "{ROOT / "scripts" / "cage" / "shell_runner.py"}"'
 CAGED_SERVER = (
     f'"C:\\Python312\\python.exe" "{ROOT / "scripts" / "cage" / "caged_server.py"}" '
-    '--port 8898 --codex-home "C:\\Users\\you\\.codex"'
+    '--port 8898 --codex-home "C:\\Users\\example\\.codex"'
 )
 
 

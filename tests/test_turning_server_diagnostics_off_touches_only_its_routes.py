@@ -4,7 +4,6 @@ The routes only read: the list of engines the server's engine manager holds, the
 uses, and the landing heartbeat. Turning the row off takes the three routes away and leaves the manager and the registry
 alone. The Tools panel on the older full page and the command line's check of a running Thomas read them.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

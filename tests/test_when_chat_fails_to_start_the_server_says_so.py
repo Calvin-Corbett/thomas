@@ -8,7 +8,6 @@ side routes and the deliverable routes, are logged and left out when they cannot
 The words the Plugins page shows for the row are held here sentence by sentence. The routes, the message and the refusal
 to turn it off are in tests/test_the_chat_row_has_no_off_switch_and_serves_chat.py.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

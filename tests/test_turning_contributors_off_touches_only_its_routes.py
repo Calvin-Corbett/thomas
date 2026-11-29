@@ -3,7 +3,6 @@
 The route only reads: it counts the changes on this copy of Thomas by who made them. Turning the row off takes the route
 away and leaves the history, and every other part of Thomas, alone. The Contributors section of Settings reads it.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

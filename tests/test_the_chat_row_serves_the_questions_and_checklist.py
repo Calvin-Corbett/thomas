@@ -9,7 +9,6 @@ Proofs of ``thomas.server.rows.chat``, ``thomas.server.routes.user_questions_rou
 and ``tests/test_session_scope.py``, and that no required row has an off switch is in
 ``tests/test_a_required_row_has_no_off_switch.py``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

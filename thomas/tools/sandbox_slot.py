@@ -1,6 +1,6 @@
 """The sandbox slot: how a command is run, as a ladder of four outcomes.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md (slots). This describes the decision
+Spec: the design notes (slots). This describes the decision
 ``thomas/tools/shell.py`` makes before it runs a command. Nothing outside tests calls it yet, and
 the shell keeps its own copy of the decision until a later wave moves it here.
 

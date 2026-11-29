@@ -94,7 +94,7 @@ def test_promoter_restarts_carry_the_time_and_the_event_and_never_the_line(tmp_p
     log = tmp_path / "cage" / "promoter" / "promoter.log"
     log.parent.mkdir(parents=True)
     log.write_text(
-        "2026-10-09 13:00:00,250 pid=7 promoter started for C:\\Users\\someone\\Thomas\n"
+        "2026-10-09 13:00:00,250 pid=7 promoter started for C:\\Users\\example\\Thomas\n"
         "2026-10-09 13:05:00,000 pid=7 self-x: landed\n"
         "2026-10-09 14:00:00,000 pid=7 promoter process exiting\n",
         encoding="utf-8",
@@ -120,7 +120,7 @@ def test_the_paths_match_what_thomas_writes(tmp_path: Path) -> None:
 
 RUN = "run-x"
 PROMOTER_LOG = (
-    "2026-10-09 13:00:00,250 pid=7 promoter started for C:\\Users\\someone\\Thomas\n"
+    "2026-10-09 13:00:00,250 pid=7 promoter started for C:\\Users\\example\\Thomas\n"
     "2026-10-09 13:05:00,000 pid=7 self-x: landed\n"
     "2026-10-09 14:00:00,000 pid=7 promoter process exiting\n"
     "2026-10-09 15:00:00,500 pid=8 promoter stopped by an error it did not catch\n"

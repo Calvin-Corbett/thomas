@@ -9,7 +9,6 @@ server, and ``tests/test_the_realtime_page_through_off_and_on.py`` opens the pag
 
 The row writes two keys on the app, so this is also where a row that writes to the app is held to giving them back.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

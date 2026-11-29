@@ -7,7 +7,6 @@ a call already running is not cut off, and that the command line never had the t
 
 ``thomas.notifications.tools`` and ``thomas.notifications.delegation_hooks`` are what the row names.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

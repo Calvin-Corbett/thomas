@@ -1,6 +1,6 @@
 """The checker's PASSED means tests ran and passed, in copies nothing else wrote into (2026-10-14 review, B3-B5).
 
-Part 4 of docs/superpowers/specs/2026-10-12-praxis-production-line-design.md, section 8.2 condition 2. These tests use
+Part 4 of the design notes, section 8.2 condition 2. These tests use
 their own git repo and tmp folders and fake the test runner, except where a test says it runs pytest itself.
 """
 

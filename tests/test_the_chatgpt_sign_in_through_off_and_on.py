@@ -5,7 +5,6 @@ below swaps ``TCPSite`` for one that binds a scratch port when asked for 1455: n
 ``thomas.server.rows.openai_codex`` is the row and ``thomas.server.routes.openai_codex_aiohttp`` holds the listener. No test
 imports a row, and a check follows one import, so naming both here is how it finds this file.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

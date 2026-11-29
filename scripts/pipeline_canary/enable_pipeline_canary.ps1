@@ -8,7 +8,7 @@
 # Each pass reads dev. When dev has moved and the move changed thomas/server/precard or thomas/server/proof, it measures
 # the test selection of the last good commit and of dev's head on one fixed change, and on an alarm it tells you, turns
 # the express window off, holds those folders, and puts the revert on your card. Its lines go to
-# .thomas\pipeline_canary\canary.log in the checkout. See docs/superpowers/specs/2026-10-27-pipeline-canary-design.md.
+# .thomas\pipeline_canary\canary.log in the checkout. See the design notes
 #
 # Rollback: Unregister-ScheduledTask -TaskName ThomasPipelineCanary -Confirm:$false
 

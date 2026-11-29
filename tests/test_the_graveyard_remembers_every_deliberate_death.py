@@ -1,7 +1,7 @@
 """A deliberate deletion must leave a record a gate can read -- and a missing
 record file must never be confused with an empty one that lied.
 
-Five contracts are pinned here (spec: docs/superpowers/plans/2026-08-24-
+Five contracts are pinned here (spec: the design notes
 graveyard-with-teeth.md, Task 1):
 
 1. record + load round-trip for both kinds (branch, file).

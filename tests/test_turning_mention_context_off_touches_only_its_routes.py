@@ -4,7 +4,6 @@ No page in Thomas calls these routes any more. No turn in chat calls them either
 waits on goes with them. What they hold, the threads and sessions you register, lives on a module, so it has to be
 dropped by the stop and not left for the next time the row is on.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

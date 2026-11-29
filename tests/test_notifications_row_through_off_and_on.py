@@ -7,7 +7,6 @@ the tools there and takes them out. The notifier that a delegated task's ending
 uses is the one ``thomas.server.chat_delegation_emitter`` is lent, and ``thomas.notifications.delegation_hooks`` is what
 it saves through. The words of the row are held to these in ``tests/test_the_notifications_row_says_what_is_true.py``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

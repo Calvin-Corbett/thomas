@@ -13,3 +13,7 @@
 thomas/security/secret_canaries.py | private security tooling that stays out of the public repository
 tests/test_secret_canaries.py | the tests for that private tooling
 OWNER_STEPS.md | the steps for setting up your own windows and helper accounts, not for people who install Thomas
+docs/HANDOFF_CALVIN_2026-08-14.md | a personal handoff note to you from an agent session, not documentation for people who install Thomas
+docs/KNOWN_ISSUES.md | the development branch's internal issue log; public issues belong in GitHub Issues
+docs/ops/NEXT_AGENT_HANDOFF.md | agent-to-agent handoff notes for the development branch
+docs/ops/agent_handoff_log.md | the agents' internal handoff log

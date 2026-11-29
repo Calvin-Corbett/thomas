@@ -1,6 +1,6 @@
 """The sessions slot: where every part of Thomas gets the store for a folder of chat sessions.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md (slots). Any process that may import ``thomas.chat``
+Spec: the design notes (slots). Any process that may import ``thomas.chat``
 can use it (``from thomas.chat.session_slot import sessions``): there is no kernel and no server in the way. The kernels
 carry the same object under ``SESSIONS`` for rows that ask for it.
 

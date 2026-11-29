@@ -5,7 +5,6 @@ change. It reads text and starts nothing, so a landing pays almost nothing for i
 fails here until this list has it with a test that shows it, so none of them lands on the strength of having been true
 once. Reading the page is what ``tests/test_the_realtime_page_through_off_and_on.py`` does.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

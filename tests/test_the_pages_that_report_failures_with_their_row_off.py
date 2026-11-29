@@ -8,7 +8,6 @@ failure made on purpose in Chat.
 Proofs of ``thomas.server.rows.issues`` and ``thomas.server.routes.issues_aiohttp``, for the words in
 ``tests/test_turning_issues_off_touches_only_its_routes.py``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

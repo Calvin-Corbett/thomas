@@ -9,7 +9,7 @@ from it and does what it did before.
 
 The journal uses this module directly; plugin-row integration is a later task.
 
-Spec: docs/superpowers/specs/2026-11-04-durable-thomas-design.md section 1.
+Spec: the design notes
 """
 
 from __future__ import annotations

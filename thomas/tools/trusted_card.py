@@ -15,7 +15,7 @@ prompt may carry. This is the server's half:
 Honest scope: this closes a TRICKED Thomas (the model fooled, the code intact).
 Against a HACKED one, code in this process can reach around any check written
 here; the commit-master and the caged server are what close that
-(docs/superpowers/specs/2026-09-22-trusted-self-change-design.md).
+.
 """
 
 from __future__ import annotations

@@ -1,6 +1,6 @@
 """Code outside a carved plugin touches only the modules its manifest's ``door`` names.
 
-Spec: docs/superpowers/specs/2026-10-29-kernel-plugins-fast-checks-design.md section 2a. A check that runs only a
+Spec: the design notesa. A check that runs only a
 plugin's tests cannot see a break in the code that depends on it, so everything that depends on it must have a name
 those tests can pin. Selection runs this in every full check (``proof.selection.ALWAYS``), whatever changed.
 """

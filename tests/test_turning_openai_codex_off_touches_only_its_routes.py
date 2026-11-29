@@ -8,7 +8,6 @@ A sign-in opens a listener on a fixed port of this machine, and the existing rou
 here does: each process below swaps the sign-in start for one that ends at once, so ``/login`` does not wait five minutes and
 no port is bound. ``tests/test_the_chatgpt_sign_in_through_off_and_on.py`` runs the real listener on a scratch port.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

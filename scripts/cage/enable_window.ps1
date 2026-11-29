@@ -4,7 +4,7 @@
   Run elevated, once. Safe to run again.
 
 .DESCRIPTION
-  Part 4 of docs/superpowers/specs/2026-10-12-praxis-production-line-design.md (sections 8.1, 8.4, 8.7, 8.8).
+  Part 4 of the design notes (sections 8.1, 8.4, 8.7, 8.8).
 
     1. The local account thomas-checker: not an administrator, a new random password every run that is never shown
        or stored (the scheduled task keeps it, as enable_caged_server.ps1 does for thomas-agent).

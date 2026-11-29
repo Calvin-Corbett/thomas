@@ -8,7 +8,6 @@ started by the server and written by the loop, neither of which is the row.
 Proofs of ``thomas.server.rows.file_audit`` and ``thomas.server.routes.audit``. The shell side is in
 ``tests/test_server_app_core.py`` and ``tests/test_server_access_mode.py``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

@@ -2,7 +2,7 @@
 
 ``thomas/server/proof/`` stands apart from the check that uses it, because a second caller is already
 specified: the ratchet's §3 "the proof set"
-(``docs/superpowers/specs/2026-09-23-praxis-ratchet-design.md``) asks for a ``proof_set(changed_files)``
+ asks for a ``proof_set(changed_files)``
 and says it "has no equivalent in the repo today". The ratchet is not on dev: it is being built in another
 Thomas project's own copy (``thomas/server/ratchet/``), so on dev this is one caller and a second on its
 way, not two.
@@ -252,9 +252,9 @@ def test_a_proof_inherits_none_of_your_thomas_git_or_pytest_variables(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
     """Your words: "Never let the check write my real data... never use the running copy's git index"."""
-    monkeypatch.setenv("THOMAS_DB_PATH", r"C:\Users\you\AppData\Local\Thomas\thomas.db")
-    monkeypatch.setenv("THOMAS_GREEN_ROOT", r"C:\Users\you\AppData\Local\Thomas\green")
-    monkeypatch.setenv("GIT_INDEX_FILE", r"C:\Users\you\Thomas\.git\index")
+    monkeypatch.setenv("THOMAS_DB_PATH", r"C:\Users\example\AppData\Local\Thomas\thomas.db")
+    monkeypatch.setenv("THOMAS_GREEN_ROOT", r"C:\Users\example\AppData\Local\Thomas\green")
+    monkeypatch.setenv("GIT_INDEX_FILE", r"C:\Users\example\Thomas\.git\index")
     monkeypatch.setenv("PYTEST_ADDOPTS", "--exitfirst")
     monkeypatch.setenv("PATH", "keep-me")
 

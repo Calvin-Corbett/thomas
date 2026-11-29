@@ -5,7 +5,6 @@ The page is ``thomas/server/web/settings.plugins-panel.js`` with ``thomas/server
 stood in for here by the browser. This walks a real scratch server with every plugin on, on a home and a project catalog
 of its own, and counts what the page asks for.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

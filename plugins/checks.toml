@@ -1,5 +1,4 @@
 # The checks plugin: the check before your card (thomas/server/precard) and its proof machinery (thomas/server/proof).
-# Spec: docs/superpowers/specs/2026-10-29-kernel-plugins-fast-checks-design.md.
 # tests = the tests that import this code and nothing of Thomas outside the kernel, this code and its needs, directly
 # or through the test helpers they import (tests/test_plugins_stay_fenced.py holds that). Tests that also reach other
 # parts of Thomas (30 on 2026-10-29: project storage, the ratchet, hand-in holds, the server's startup, the fixtures of

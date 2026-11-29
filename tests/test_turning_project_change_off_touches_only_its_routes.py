@@ -7,7 +7,6 @@ The route reads what a Thomas project changed in its private copy, and no page c
 The row is ``thomas.server.rows.project_change`` and its code is ``thomas.server.routes.self_project_change_routes``,
 and those names are how a check finds this file when either changes.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

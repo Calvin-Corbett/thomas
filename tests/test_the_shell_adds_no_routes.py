@@ -46,7 +46,7 @@ CEILING = 53
 SLACK = 0
 LIST = Path(__file__).with_name("shell_routes_recorded.txt")
 FIX = (
-    "FIX: make it a row with docs/superpowers/plans/2026-10-31-moving-a-feature-into-a-row.md, "
+    "FIX: make it a row with the design notes, "
     "do not raise the ceiling."
 )
 

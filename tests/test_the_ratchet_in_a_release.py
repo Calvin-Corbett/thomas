@@ -11,7 +11,6 @@ The row's words hold in a release because of that: it is a copy of Thomas that i
 run. ``tests/test_every_release_carries_the_plugin_list.py`` holds the row's state, and this file holds what ``active``
 means there. ``thomas.server.rows.ratchet`` is named here so that a check of the row finds this file.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

@@ -10,7 +10,6 @@ and a caller on another machine with no token could start a review; one test pin
 Proofs of ``thomas.server.rows.self_review`` and ``thomas.server.routes.self_review``. The cache and its clocks are in
 ``tests/test_self_review_answers_fast_and_stamps_its_age.py``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

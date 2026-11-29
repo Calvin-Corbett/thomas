@@ -8,7 +8,6 @@ going is held by this row until it ends, which ``tests/test_turning_praxis_off_w
 This is the proof of ``thomas.server.rows.praxis``, ``thomas.server.routes.praxis_run_routes`` and
 ``thomas.server.praxis.startup``, for the routes and the code.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

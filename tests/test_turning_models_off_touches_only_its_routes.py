@@ -8,7 +8,6 @@ model list once a day, and only a test that names that task can see it stop, bec
 answers 404 whether or not it carries on. ``thomas.server.rows.models``, ``thomas.server.routes.models_aiohttp`` and
 ``thomas.models.catalog_refresh`` are the row, the routes and that loop. No test imports a row, so each is named here.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

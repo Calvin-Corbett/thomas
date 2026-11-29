@@ -16,7 +16,7 @@ WEB = Path(__file__).resolve().parent.parent / "thomas" / "server" / "web"
 # Made-up folders that belong to nobody. Add an entry only for another made-up folder.
 NEUTRAL_EXAMPLES = frozenset(
     {
-        "C:\\Users\\you\\projects\\my-app",
+        "C:\\Users\\example\\projects\\my-app",
         "C:\\VMs\\ThomasWorkerTemplate.vhdx",
     }
 )

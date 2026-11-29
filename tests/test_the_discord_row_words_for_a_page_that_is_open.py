@@ -5,7 +5,6 @@ Off, and an open page did not wait for a press, it asked once by itself and show
 read On. Only a reload turns the card to Off. This walks a channel that was set up and is on, turns the row off under
 an open page, and reads the card, the 404 line and the controls where a window shows them.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

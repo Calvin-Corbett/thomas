@@ -8,7 +8,6 @@ and it reads the same saved changes without the routes (``tests/test_turning_ove
 The word overlay names this one thing: the file of saved interface changes that Redesign, a theme edit and a rename write.
 The CLI in ``thomas/server/overlay/cli.py`` reads and writes the same file with no server, and this row does not reach it.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

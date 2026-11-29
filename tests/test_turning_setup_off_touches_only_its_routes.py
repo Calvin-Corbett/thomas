@@ -5,7 +5,6 @@ Four of the eight have a page: Easy Setup reads ``/api/setup/bootstrap``, ``/api
 row off is in ``tests/test_turning_setup_off_what_easy_setup_shows.py``, and what a stop does to work still running is in
 ``tests/test_turning_setup_off_with_work_running.py``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

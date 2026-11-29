@@ -1,6 +1,6 @@
 """Everything Thomas is and runs belongs to the kernel or to exactly one plugin.
 
-Spec: docs/superpowers/specs/2026-10-29-kernel-plugins-fast-checks-design.md section 7. You asked for a small kernel with
+Spec: the design notes You asked for a small kernel with
 everything else as plugins. Selection runs this in every full check (``proof.selection.ALWAYS``), so a new file in a code
 folder is claimed the day it lands, and "everything" stays true.
 """

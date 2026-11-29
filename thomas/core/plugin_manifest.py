@@ -1,6 +1,6 @@
 """Plugin manifests: which plugin owns a path, and which changes can be checked as one plugin alone.
 
-Spec: docs/superpowers/specs/2026-10-29-kernel-plugins-fast-checks-design.md. A plugin is ``plugins/<name>.toml`` at
+Spec: the design notes A plugin is ``plugins/<name>.toml`` at
 the repo root, claiming paths by glob (``**`` spans folders, ``*`` and ``?`` stay inside one). Standard library only:
 this sits beside the kernel at the bottom of the tree.
 """

@@ -1,5 +1,5 @@
 """Four files rode through the worktree-fleet salvage/restore operation as
-debris and were never cleaned up (recon: `.superpowers/sdd/2026-08-25-phase2-
+debris and were never cleaned up (recon: the design notes
 recon/recon.md` Section 3c, Section 4 #4): `thomas/server/app_part03.py` is an
 orphan half of a `*_part*.py` loader that only activates when ALL FOUR
 `app_part01..04.py` exist (`thomas/server/app.py:16-25`) -- only this one is

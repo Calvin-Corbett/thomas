@@ -6,7 +6,6 @@ words to that. The route module is ``thomas.server.routes.voice_routes``, and it
 ``thomas.server.voice_studio``, ``thomas.server.voice_settings`` and ``thomas.server.voice_fast_model``. The routes'
 behaviour, with a stand-in for Voice Studio, is in ``tests/test_the_voice_routes_talk_to_voice_studio.py``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

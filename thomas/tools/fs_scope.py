@@ -1,6 +1,6 @@
 """The files slot: which paths a root lets through.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md (slots). This is a scope policy, not an I/O layer:
+Spec: the design notes (slots). This is a scope policy, not an I/O layer:
 it decides whether a path stays inside a root and whether a file may be read, and it never opens one.
 
 ``_safe_path`` and ``_is_read_protected_path`` live here and are still imported from ``thomas.tools.filesystem``,

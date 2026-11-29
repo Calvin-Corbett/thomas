@@ -6,7 +6,7 @@ third branch -- an id that DOES resolve, i.e. every "continue this task" -- take
 its project root straight from the stored conversation and never checks it.
 
 That branch is reachable today, not hypothetically. Measured against the running
-server on this workspace: 20 Code conversations resolve to ``C:\\Users\\corbe\\Thomas``,
+server on this workspace: 20 Code conversations resolve to ``C:\\Users\\example\\Thomas``,
 three of them with real turns, and the changes endpoint offers one of them
 ``notes.txt`` -- a file sitting in the repository root because a Code task wrote
 it there. Revert is ``git checkout -- <file>``, and for an untracked file it is a

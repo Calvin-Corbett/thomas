@@ -5,7 +5,6 @@ watching when the next start came. A tick that ran longer than that went on besi
 and one log. ``thomas.core.engine_manager`` lists the sweep for the tools panel and starts it for the command line, and
 those are held here too, with ``thomas.server.aliveness_default``, which starts the server's engines without it.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

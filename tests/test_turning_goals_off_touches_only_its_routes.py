@@ -7,7 +7,6 @@ Thomas's state, which the self-upgrade engine writes. The chat tools write a sec
 asked for, read back out of one conversation. So off cannot stop goals in chat, and these tests hold the row's words to
 that.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

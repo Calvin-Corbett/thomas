@@ -5,7 +5,6 @@ server started in and writes an upload under it. ``thomas.server.rows.realtime``
 ``thomas.marketplace.realtime.routes``, and ``thomas.marketplace.realtime.ws_handler`` is what runs the session. No test
 imports a row, and a check follows one import, so naming all three here is how it finds this file.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

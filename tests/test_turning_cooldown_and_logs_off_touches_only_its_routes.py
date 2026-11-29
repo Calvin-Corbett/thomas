@@ -7,7 +7,6 @@ there. What goes is what the page learns from them, and these tests hold the row
 ``/api/logs/export`` answers 404 by itself on a server with no logs folder, so ``seen`` is given one. A 404 there with the
 row off then cannot be the handler's, and ``remote``, which has none, holds the handler's own answer.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

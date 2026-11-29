@@ -70,7 +70,7 @@ def test_these_files_never_land_in_a_window(path: str, status: str, words: str) 
         "scripts/praxis/window_audit.py",
         "scripts/fast_tests_plugin.py",
         "tests/helpers_for_x.py",
-        "docs/superpowers/plans/next.md",
+        "the design notes",
         "plans/thomas/WORKBOARD.md",
         "thomas/README.md",
     ],

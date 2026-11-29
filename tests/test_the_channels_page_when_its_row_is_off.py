@@ -8,7 +8,6 @@ The page's code is ``036_workbench_editors_08.js`` and ``038_module_rendering_di
 ``thomas.server.routes.discord_channels_aiohttp``, which is the row ``thomas.server.rows.discord``. The words of that row
 say what the card shows with it off, and this reads the card.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

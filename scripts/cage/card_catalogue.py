@@ -81,7 +81,7 @@ KINDS: dict[str, CardKind] = {
         body="Run {tool} with exactly: {args}",
         fields=("tool", "args"),
     ),
-    # Part 4 (docs/superpowers/specs/2026-10-12-praxis-production-line-design.md, section 8): your window. Only the
+    # Part 4: your window. Only the
     # promoter's own window loop asks these (scripts/cage/window_loop.py); the owner's desk never does. {cap} is one of
     # this file's own words (window_cap_words); {ends} names the day and time, or the date for a window of more than
     # six days, since a window can last until you turn it off.

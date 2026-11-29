@@ -14,7 +14,6 @@ limit, and its ``machine-load`` thread starts on first use and belongs to whoeve
 ``thomas/server/capacity_ledger.py`` holds what the checks have reserved. ``capacity`` on the Build queue's card is a third
 thing, from a route of its own.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

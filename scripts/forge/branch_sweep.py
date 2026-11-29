@@ -3,7 +3,7 @@
 around forever -- it gets archived, recorded, and deleted.
 
 WHY STANDALONE, NOT A ``thomas/forge/branch_custodian.py`` EXTENSION: the
-plan (``docs/superpowers/plans/2026-08-27-branch-equilibrium.md``, Task 2)
+plan
 asked for exactly this check first. ``thomas/forge/branch_custodian.py`` is
 NOT a pinned/protected file -- it appears in neither
 ``agent_safety.toml[protected]`` nor ``[runtime_protection]`` nor

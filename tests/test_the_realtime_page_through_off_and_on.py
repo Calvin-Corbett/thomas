@@ -8,7 +8,6 @@ asks for with the row off, because a page that asks without end can freeze a win
 ``thomas.server.rows.realtime`` is the row and ``thomas.marketplace.realtime.routes`` serves the page, named here because
 no test imports a row, and a check finds a test by the names in it.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

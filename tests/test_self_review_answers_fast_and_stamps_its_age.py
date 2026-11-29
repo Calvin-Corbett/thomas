@@ -2,7 +2,7 @@
 
 The handler used to run a 15-30s synchronous LLM generation inline, so any
 caller with an ordinary timeout saw HTTP_000 -- a working instrument reading
-as dead (`.superpowers/sdd/2026-08-25-phase2-recon/recon.md` Section 4 #5).
+as dead.
 The fix serves an app-scoped, TTL-cached, stamped report and refreshes it in
 the background, single-flighted. These tests never call a real model --
 `generate_self_review` is monkeypatched at the module level.

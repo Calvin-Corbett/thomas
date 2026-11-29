@@ -7,7 +7,6 @@ its routes are in ``thomas.server.routes.mission`` and ``thomas.server.routes.wo
 ``thomas.server.routes.mission_control_routes``. The page at ``/mission`` is the server's own and is not one of the 76.
 What the row does to the engine it starts is in ``tests/test_turning_work_off_closes_the_engine_it_started.py``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

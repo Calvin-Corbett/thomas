@@ -6,7 +6,6 @@ already open says voice is turned off when its switch is clicked and then asks n
 ``tests/web_fixtures/voice_page_fixture.py``. A server really started with the plugin off answers 404 on every route, which
 ``tests/test_turning_voice_off_touches_only_its_routes.py`` shows.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

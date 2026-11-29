@@ -57,5 +57,5 @@
   apart is that a second one is being built in another project's copy and not on dev yet — the
   ratchet's design asks for a `proof_set(changed_files)` and says it "has no
   equivalent in the repo today"
-  (`docs/superpowers/specs/2026-09-23-praxis-ratchet-design.md`, §3). It has one
+. It has one
   now, so that work can call this step rather than write it twice.

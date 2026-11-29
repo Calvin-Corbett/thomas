@@ -7,7 +7,6 @@ are in this file and in ``tests/test_turning_browser_off_stops_the_browser.py``.
 the switch under Autonomy in Settings is read, so a change to any of them runs this file. ``thomas/server/rows/default.toml``
 holds the words themselves.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

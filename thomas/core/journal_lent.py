@@ -4,7 +4,7 @@ No journals are lent by default. :func:`lend` installs a caller-supplied object 
 back only that particular loan, without clearing a newer loan. :class:`JournalDamaged` lives here so a reader can
 catch it without importing the journal implementation. Plugin-row and hand-in integration are separate work.
 
-Spec: docs/superpowers/specs/2026-11-04-durable-thomas-design.md section 1.
+Spec: the design notes
 """
 
 from __future__ import annotations

@@ -5,7 +5,6 @@ is the Playwright code it lends and closes, and ``thomas.tools.browser_parity`` 
 change to ``thomas.server.app_helpers`` or ``thomas.server.worker_runtime``, where a run is given what the row lent, runs
 this file too, and ``tests/test_turning_browser_off_stops_the_browser.py`` holds what the row does with a session.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

@@ -6,7 +6,6 @@ and owns none of them. Whether each also runs by itself is settled when the serv
 the tray and ``run-ui`` set to off unless you set them yourself, so off here cannot stop those runs and on cannot start
 them. ``tests/test_what_the_upkeep_jobs_row_says_is_true.py`` holds what the row's words say about a job that is running.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

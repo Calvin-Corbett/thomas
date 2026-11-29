@@ -12,7 +12,7 @@ thing quietly reappear unless a resurrection was explicitly approved.
 
 THE HONESTY CONTRACT (this repo's documented disease is absence-reads-as-
 clean, per this program's own repeated audits -- see the resurrection
-census in ``docs/superpowers/specs/2026-08-24-praxis-first-design.md`` for
+census in `the design notes` for
 one instance of the pattern):
   * a MISSING ``docs/ops/graveyard.json`` is legitimately "nothing has been
     recorded yet" -- ``load()`` returns an empty Graveyard and prints a NOTE

@@ -2,4 +2,4 @@
 
 **Autonomy level management** | tier: support | health: yellow
 Allowed imports: core
-Known debt: workflows.py exceeds 860 lines
+Large files to split when touched: workflows.py exceeds 860 lines

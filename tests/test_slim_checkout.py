@@ -1,6 +1,6 @@
 """A slim checkout holds only the paths it is given, from git, and leaves no trace when removed.
 
-Spec: docs/superpowers/specs/2026-10-29-kernel-plugins-fast-checks-design.md section 3 (Copy).
+Spec: the design notes (Copy).
 """
 
 from __future__ import annotations

@@ -4,7 +4,6 @@
 rest of what ``thomas.server.rows.schedules`` says or leans on: what happens to a task through off and on, and that a
 row refused for any reason has started nothing. That dotted name, here, is how a check of the row finds this file.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

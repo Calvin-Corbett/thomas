@@ -8,7 +8,7 @@ carries none of the model's words; a file that guards Thomas is asked every time
 the approved bytes are not written.
 
 Honest scope: this closes a TRICKED Thomas. A HACKED one needs the commit-master
-and the caged server (docs/superpowers/specs/2026-09-22-trusted-self-change-design.md).
+and the caged server.
 """
 
 from __future__ import annotations

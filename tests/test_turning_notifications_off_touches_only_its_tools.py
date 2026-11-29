@@ -9,7 +9,6 @@ Plugins page presses it, and what is lent is read at each of the three.
 ``thomas.notifications.delegation_hooks`` are what it names. ``tests/test_notifications_row_tools.py`` holds what the
 tools do and refuse, and ``tests/test_notifications_row_through_off_and_on.py`` holds a real app.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

@@ -38,7 +38,7 @@ none. Cancel there declines nothing: each change is then asked on its own
 single card. One waiting hand-in, and a change with a guarded file, with no
 chat, or that you were asked about on its own, always get the cards above.
 
-Spec: docs/superpowers/specs/2026-09-22-trusted-self-change-design.md, section 7.
+Spec: the design notes, section 7.
 
 A change that no longer applies to ``dev`` is refused with every file that stops
 it named, in the verdict's ``conflicts`` and in its words. Measured 2026-09-24,

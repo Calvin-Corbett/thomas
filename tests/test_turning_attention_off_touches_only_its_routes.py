@@ -8,7 +8,6 @@ Proofs of ``thomas.server.rows.attention``, ``thomas.server.routes.attention_rou
 ``thomas.server.attention_tools`` and ``thomas.core.attention_cards``. What a card may carry and how one is drawn are
 in ``tests/test_attention_cards.py``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

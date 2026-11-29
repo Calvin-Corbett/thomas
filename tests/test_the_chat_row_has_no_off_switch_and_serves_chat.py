@@ -8,7 +8,6 @@ The Chat V2 route set is ``thomas.server.routes.chat_v2_registration``, the sess
 routes are ``chat_auxiliary`` and the pages workers built are ``deliverable_aiohttp``. What happens when the row fails to
 start is in tests/test_when_chat_fails_to_start_the_server_says_so.py.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

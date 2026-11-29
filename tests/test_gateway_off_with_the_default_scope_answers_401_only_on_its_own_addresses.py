@@ -5,7 +5,6 @@ unset, the check of who may call covers only ``/gateway``, ``/ws`` and ``/v1/gat
 that has gone answers 404 to a caller who shows no token, and the words on the page must say so. This asks a remote
 caller on a real server, then reads the words.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

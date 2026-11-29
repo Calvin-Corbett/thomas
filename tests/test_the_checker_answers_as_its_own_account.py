@@ -1,6 +1,6 @@
 """The checker runs a change's tests in its own copies and answers only for the exact job it was given.
 
-Part 4 of docs/superpowers/specs/2026-10-12-praxis-production-line-design.md, section 8.1: before any window opens,
+Part 4 of the design notes, section 8.1: before any window opens,
 the check runs as an account the Build teams cannot write the answer of. These tests use their own git repo and tmp
 folders, and fake the test runner: nothing here runs the real suite, the real checker account or the network.
 """

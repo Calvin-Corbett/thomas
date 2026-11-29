@@ -5,7 +5,6 @@ button in the project menu of ``chat_composer_panels.js`` inside Build. Those na
 one of them changes. The row's words say what you see, so this reads what a window shows on a real server, presses
 what you would press, and counts what the page asks for.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

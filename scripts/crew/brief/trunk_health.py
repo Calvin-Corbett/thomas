@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Trunk health: session start says whether the trunk can still sync.
 
-WHY THIS EXISTS (branch-equilibrium plan, phase 2 Task 1, docs/superpowers/
-plans/2026-08-27-branch-equilibrium.md): the 2026-08-27 cleanup found ``dev``
+WHY THIS EXISTS (branch-equilibrium plan, phase 2 Task 1, the design notes
+plans/the design notes): the 2026-08-27 cleanup found ``dev``
 746 commits unpushed because the pre-push gate battery had been failing
 silently for weeks -- nothing at session start ever said "the trunk cannot
 sync" or "the last push attempt was blocked". Worktree sprawl and branch

@@ -9,7 +9,6 @@ The row ``thomas.server.rows.schedules`` promises this, and ``SharedFileSchedule
 ``thomas.core.scheduler`` saves. Nothing here imports either, so those dotted names, here, are how a check of them finds
 this file.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

@@ -11,7 +11,6 @@ tests hold the row's words to that.
 Each sentence of those words was also checked once in a browser against a real server, with this row pressed off and on.
 A test here cannot hold what a page paints, so the tests below hold what that painting rests on.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

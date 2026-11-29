@@ -13,12 +13,12 @@ const { selectThomas, startFromChat } = context.window.ThomasSelfEdit;
 const asked = [];
 context.fetch = async url => {
   asked.push(url);
-  return { ok: true, json: async () => ({ build: { root: 'C:\\Users\\you\\Thomas' } }) };
+  return { ok: true, json: async () => ({ build: { root: 'C:\\Users\\example\\Thomas' } }) };
 };
 const chosen = [];
 await selectThomas(async (root, label) => { chosen.push([root, label]); });
 assert.deepEqual(asked, ['/api/health']);
-assert.deepEqual(chosen, [['C:\\Users\\you\\Thomas', 'Thomas']]);
+assert.deepEqual(chosen, [['C:\\Users\\example\\Thomas', 'Thomas']]);
 
 // No source folder known: it says so instead of picking nothing.
 context.fetch = async () => ({ ok: true, json: async () => ({ build: {} }) });

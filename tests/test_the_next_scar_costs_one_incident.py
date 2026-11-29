@@ -1,7 +1,7 @@
 """The next scar costs one incident -- capture teaches closure, session start
 counts the open ones.
 
-Pins phase 1.5 Task 3 (spec: docs/superpowers/plans/2026-08-25-forging-loop.md,
+Pins phase 1.5 Task 3 (spec: the design notes,
 Task 3; scripts/crew/tasks/plans.py's `## Closure` template stub;
 scripts/crew/brief/incident_surfacing.py):
 

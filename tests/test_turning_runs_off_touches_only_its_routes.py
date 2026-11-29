@@ -9,7 +9,6 @@ Two names reach that one file of code. ``thomas.marketplace.observability.run_st
 ``thomas.observability.run_store`` is a second copy that only these routes load, with a database path of its own. That
 copy is why the registrar opens the store again, and why a server started with the row off never holds it.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

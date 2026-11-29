@@ -5,7 +5,6 @@ branch on with export off would still load export. Neither route changes a chat.
 as a file, and branch writes a copy of it as a new saved chat. Both read the saved chats through the sessions store the
 server hands the row, so chat itself is not touched when they go.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

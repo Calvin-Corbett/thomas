@@ -5,7 +5,6 @@ the three routes it talks to and ``thomas.core.pause`` keeps the saved flag. The
 neither had met the other. This starts a real scratch server with every plugin on, on a home, a data folder and a project
 catalog of its own, presses the button in a real browser and reads the saved flag and the route's answer each time.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

@@ -8,7 +8,6 @@ The routes of ``thomas.server.routes.local_projects_aiohttp`` and of ``thomas.se
 what a feature test reaches. ``tests/test_server_local_projects_routes.py`` and ``tests/test_source_annotation_routes.py``
 are those, and ``tests/test_workspace_rbac_multi_tenant.py`` holds the roles.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

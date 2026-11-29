@@ -332,7 +332,7 @@ def test_tools_that_cache_into_the_repo_get_somewhere_to_write() -> None:
         probe = target / "writable.probe"
         probe.write_text("x", encoding="utf-8")
         probe.unlink()
-        assert Path(r"C:\Users\corbe\Thomas") not in target.parents, f"{name} still writes into the repo"
+        assert Path(r"C:\Users\example\Thomas") not in target.parents, f"{name} still writes into the repo"
 
 
 @pytest.mark.skipif(os.name != "nt", reason="the quoting bug is list2cmdline's, and only on Windows")

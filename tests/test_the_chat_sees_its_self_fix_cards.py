@@ -336,7 +336,7 @@ def test_a_malformed_shared_card_still_shows_as_one_change(tmp_path: Path, bad: 
 # ── Task 4: a Thomas project Chat started, settled by Autopilot's done check ──
 
 
-TASK_TEXT = "This is self-development of Thomas itself, at C:/Users/you/Thomas, NOT a new project"
+TASK_TEXT = "This is self-development of Thomas itself, at C:/Users/example/Thomas, NOT a new project"
 DONE_REPLY = json.dumps(
     {"fc": "final", "text": "DONE: The setup docs now match the installer. Checked by reading both.\nNEXT: none"}
 )
@@ -426,6 +426,6 @@ def test_the_approval_cards_subject_is_the_teams_own_title_never_a_path() -> Non
 
     titled = [said("Done, see below."), said("Wired it up.\n**TITLE:** `Composer keeps drafts across reloads`")]
     assert thomas_project._subject(titled) == "Composer keeps drafts across reloads"
-    pathy = said("Fixed C:/Users/you/Thomas/thomas/app.py and /home/you/x/y.py today. Then more.")
+    pathy = said("Fixed C:/Users/example/Thomas/thomas/app.py and /home/you/x/y.py today. Then more.")
     assert thomas_project._subject([pathy]) == "Fixed and today"
     assert thomas_project._subject([{"role": "agent", "reason": "2 file(s) changed"}]) == "Thomas self-change"

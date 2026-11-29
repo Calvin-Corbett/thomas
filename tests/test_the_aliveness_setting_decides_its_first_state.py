@@ -6,7 +6,6 @@ saved in and the engine list the tools panel shows, which ``thomas.server.rows.s
 ``thomas.server.aliveness_default`` is what reads the setting, ``thomas.server.rows.aliveness`` is the plugin, ``thomas.core.aliveness`` is the loop it starts, and
 ``thomas.core.engine_manager`` is the engine list.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

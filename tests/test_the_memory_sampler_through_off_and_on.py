@@ -8,7 +8,6 @@ Each test starts a real server with only this row on, on its own data folder, so
 real app and read the real run registry. The saved file is read only once the write that is being waited for is done,
 because polling it could make a save fail on Windows.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

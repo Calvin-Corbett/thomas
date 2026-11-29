@@ -165,7 +165,7 @@ def test_the_port_owner_note_names_the_program_and_never_its_command_line(monkey
     ("cmdline", "name"),
     [
         (r'"C:\Program Files\Chat\chat.exe" --token=abc', "chat.exe"),
-        (r"C:\Users\me\Thomas\.venv\Scripts\python.exe -m thomas.server", "python.exe"),
+        (r"C:\Users\example\Thomas\.venv\Scripts\python.exe -m thomas.server", "python.exe"),
         (r"C:\Program Files (x86)\Some App\tool.exe", "tool.exe"),
         ("/usr/bin/python3 -m thomas.server", "python3"),
         ("", ""),

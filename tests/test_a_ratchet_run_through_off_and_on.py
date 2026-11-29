@@ -9,7 +9,6 @@ Every test names this account, as the caged Thomas does, so none of them may rea
 backlog. ``run_once`` is a stand-in here, and the one test that keeps the real one hands it a repository and a cage of
 its own.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

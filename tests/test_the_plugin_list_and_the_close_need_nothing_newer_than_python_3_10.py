@@ -3,7 +3,6 @@
 The plugin floor had, twice over: ``asyncio.Runner`` in the close and a bare ``import tomllib`` in the two files that read
 the row list and the manifests, both of which arrived in Python 3.11. A whole server start on 3.10 is not proven here.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

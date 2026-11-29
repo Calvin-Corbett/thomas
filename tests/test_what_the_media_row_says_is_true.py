@@ -6,7 +6,6 @@ test names the sentence it holds, so a change to the words has to come through h
 ``thomas.server.rows.media`` and ``thomas.server.routes.media_generation_routes`` are named here because this file imports
 neither, and those names are how a check finds it.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

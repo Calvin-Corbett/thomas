@@ -1,6 +1,6 @@
 """A self-fix whose patch could reach outside Thomas's code is refused before you are asked.
 
-From the spec's CVE survey (docs/superpowers/specs/2026-09-22-trusted-self-change-
+From the spec's CVE survey (the design notes
 design.md, section 7, "write safety"): a patch may not add a symlink or submodule,
 change a file mode, rename, touch runtime/ or git itself, climb out with ``..``,
 or write through a folder that is really a link. Each of these is refused by the

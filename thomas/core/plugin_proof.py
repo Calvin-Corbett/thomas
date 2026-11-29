@@ -1,6 +1,6 @@
 """A plugin's proof set: the tracked files a slim copy must hold to check a change inside the plugin.
 
-Spec: docs/superpowers/specs/2026-10-29-kernel-plugins-fast-checks-design.md section 3. Standard library only.
+Spec: the design notes Standard library only.
 ``python -m thomas.core.plugin_proof <name>`` prints the set's size for a manifest in the current checkout, and the
 seeds (kernel, code, needs, tests, harness) that pull in the most files.
 """

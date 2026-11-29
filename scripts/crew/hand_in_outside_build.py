@@ -3,7 +3,7 @@
 The format is the one the promoter reads (scripts/cage/self_change_checks.read_submission) and the one the caged
 server and the pipeline canary write: a folder ``self-<id>`` holding ``change.patch`` and ``submission.json``, put in
 place by a rename so the promoter never reads half of one. See
-docs/superpowers/plans/2026-11-03-handing-an-outside-agents-work-to-thomas.md.
+the design notes
 
 Git runs through ``scripts.pipeline_canary.act._git`` (bytes in and out, already a counted process launch), so this
 file starts no process of its own. The clone is somebody else's: :func:`git` here turns off everything its config or

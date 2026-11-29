@@ -9,7 +9,6 @@ The row is ``thomas.server.rows.project_queue`` and its code is ``thomas.server.
 those names are how a check finds this file when either changes. The queue tests, ``tests/test_a_self_project_queue.py``
 and ``tests/test_self_improvement_planner.py``, build their own app and call the registrar directly.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

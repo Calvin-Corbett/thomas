@@ -6,7 +6,6 @@ the thread, and reads the loop itself, can see that. ``thomas.server.rows.aliven
 ``thomas.server.aliveness_default`` is where the server starts its engines. No test imports a row, so each of those is
 named here, and the other proof of this row names the same two.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

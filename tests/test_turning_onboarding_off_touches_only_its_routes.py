@@ -6,7 +6,6 @@ in the shell and not in this row. These tests hold the row's words to that: with
 
 The desktop routes that share a path prefix with these are the desktop row's, and turning this one off leaves them.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

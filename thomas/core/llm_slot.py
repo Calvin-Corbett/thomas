@@ -1,6 +1,6 @@
 """The models slot: where every part of Thomas gets a model client.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md (slots). A slot is one thing the whole program
+Spec: the design notes (slots). A slot is one thing the whole program
 shares, filled by one provider, and a row may add to it but never replace it.
 
 ``Models.open`` builds the same ``LLMClient`` the call site built before and nothing more, so moving a site onto the slot

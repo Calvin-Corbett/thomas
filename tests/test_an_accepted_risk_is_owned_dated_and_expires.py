@@ -1,6 +1,6 @@
 """An accepted risk has an owner, a date, and an expiry -- not a shrug.
 
-Five contracts are pinned here (spec: docs/superpowers/plans/2026-08-25-
+Five contracts are pinned here (spec: the design notes
 forging-loop.md, Task 1), all copied byte-for-byte from the graveyard's
 established registry pattern (scripts/forge/graveyard.py):
 

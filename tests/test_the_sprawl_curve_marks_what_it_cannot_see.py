@@ -1,5 +1,5 @@
 """The sprawl curve never guesses (branch-equilibrium plan, phase 2 Task 3,
-docs/superpowers/plans/2026-08-27-branch-equilibrium.md).
+the design notes).
 
 ``scripts/forge/sprawl_history.py`` reads five sources -- remote-tracking
 reflogs, the graveyard, archive refs, hardcoded milestone shas, and two

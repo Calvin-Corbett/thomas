@@ -3,7 +3,6 @@
 Proves thomas.server.rows.public_release and thomas.server.routes.public_release_routes. The release tool is replaced by
 a stand-in in the server's own process, so no preview of the real checkout is built and nothing is sent anywhere.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

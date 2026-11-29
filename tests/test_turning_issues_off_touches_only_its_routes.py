@@ -10,7 +10,6 @@ another machine with no token reads the summary today. That is how the routes we
 Proofs of ``thomas.server.rows.issues`` and ``thomas.server.routes.issues_aiohttp``. The routes themselves are in
 ``tests/test_issues_routes.py`` and the pages in ``tests/test_the_pages_that_report_failures_with_their_row_off.py``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

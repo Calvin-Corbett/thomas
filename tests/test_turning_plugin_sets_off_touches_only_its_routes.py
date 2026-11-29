@@ -8,7 +8,6 @@ them names the test that shows it, in this file or in ``tests/test_plugin_sets_a
 The row is ``thomas.server.rows.plugin_sets`` and its routes are ``thomas.server.ready_made_sets``, and those names are how a check finds this file when it changes. The
 sets and headings are ``thomas/server/rows/sets.toml``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

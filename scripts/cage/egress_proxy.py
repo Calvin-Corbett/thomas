@@ -1,6 +1,6 @@
 """The cage's one way out: a proxy that runs as you and forwards only to pinned hosts.
 
-Project 4b of docs/superpowers/plans/2026-09-22-caged-server.md. The firewall rule
+Project 4b of the design notes The firewall rule
 (scripts/cage/enable_network_fence.ps1) stops the cage account reaching any
 address but loopback. What it may still reach -- the model providers, PyPI, npm --
 it reaches through this proxy, which runs inside the promoter service as you,

@@ -8,7 +8,6 @@ those twelve, and the index reads a list nothing writes, so on a new install it 
 further away still: the bookmarks bar keeps its list in the browser, and the Discord history, the code search and the
 chat list filter have nothing to do with these routes.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

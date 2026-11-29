@@ -7,7 +7,6 @@ The word media names other things. ``thomas/marketplace/autonomy/media_agents.py
 ``media-service.js`` have nothing to do with these routes. Files in a chat and pictures in Library are served by
 ``/deliverable``, so they stay with the row off.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

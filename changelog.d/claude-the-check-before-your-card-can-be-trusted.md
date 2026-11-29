@@ -25,7 +25,7 @@
   - *A base re-run that timed out excused the failure* and the card called it "each confirmed on its own".
     A timed-out re-run on either copy now blocks, and a failure excused only by dev's own run is counted as
     "not settled by a re-run on its own".
-  - The ratchet plan (`docs/superpowers/plans/2026-09-24-praxis-ratchet.md`, Tasks 3–4) now calls
+  - The ratchet plan now calls
     `thomas/server/proof/` instead of writing a second selection and runner.
   - `thomas_project.py` (800 → 703 lines) and `routes/evolve_agent_autopilot.py` (799 → 672) had code moved
     out into `thomas_project_words.py` and `routes/autopilot_messages.py` before anything was added.

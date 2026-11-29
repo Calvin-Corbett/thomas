@@ -12,7 +12,6 @@ say why. With neither owned, nothing would stop or record the job, which would r
 Everything runs in a process of its own, on the real server, the real task records and the real lock. Only the steps that
 would load a model, send a request to Hugging Face or download a model are replaced, by ones that hold their thread.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

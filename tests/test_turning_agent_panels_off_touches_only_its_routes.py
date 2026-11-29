@@ -10,7 +10,6 @@ Nothing in Thomas feeds any of them. Only a program calling these routes does. T
 fleet also names ``thomas/cli/fleet_tui.py`` and ``thomas/core/fleet_management.py``, and telemetry names
 ``thomas/core/usage_telemetry.py``, none of which touch these stores.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

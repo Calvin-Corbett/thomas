@@ -8,7 +8,6 @@ The word rotation is in these routes and on no page. A page can save a key for a
 a reminder, sets how often a key should change, or removes a key saved this way, so the row's words talk about saving.
 Settings does remove a key when you blank its box and save, but that key is in your preferences, a different store.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

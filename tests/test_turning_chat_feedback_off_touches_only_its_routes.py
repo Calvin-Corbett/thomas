@@ -3,7 +3,6 @@
 ``POST /api/chat/feedback`` appends one line to ``.thomas/feedback.jsonl`` and ``GET`` lists the lines. Neither changes
 what Thomas answers, so off takes away only the saving and the listing. These tests hold the row's words to that.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

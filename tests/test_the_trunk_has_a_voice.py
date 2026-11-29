@@ -1,5 +1,5 @@
 """The trunk's syncability gets a voice at session start (branch-equilibrium
-plan, phase 2 Task 1, docs/superpowers/plans/2026-08-27-branch-equilibrium.md).
+plan, phase 2 Task 1, the design notes).
 
 Before this module, ``dev`` sat 746 commits unpushed because the pre-push
 gate battery had been failing silently for weeks -- nothing at session start

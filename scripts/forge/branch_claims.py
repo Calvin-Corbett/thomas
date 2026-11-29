@@ -14,7 +14,7 @@ it to decide which local branches have outlived their claim.
 
 FIELD SHAPE: ``branch``/``owner``/``purpose``/``created_on``/``expires_on``/
 ``refs`` -- the schema fixed by the plan
-(``docs/superpowers/plans/2026-08-27-branch-equilibrium.md``, Task 2). No
+. No
 ``id`` field: a claim is looked up by branch name directly (see NEWEST WINS
 below), the same way the graveyard's ``dead_ref_names()`` is keyed by branch
 name rather than record id.

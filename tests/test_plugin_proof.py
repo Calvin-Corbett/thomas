@@ -1,6 +1,6 @@
 """A plugin's proof set: what a slim copy must hold to check a change inside it.
 
-Spec: docs/superpowers/specs/2026-10-29-kernel-plugins-fast-checks-design.md section 3.
+Spec: the design notes
 """
 
 from __future__ import annotations

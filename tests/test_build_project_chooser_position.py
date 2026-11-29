@@ -133,7 +133,7 @@ LIBRARY = {
     "ok": True,
     "projects": [
         {
-            "root_path": f"C:/Users/you/Thomas/projects/p{n}",
+            "root_path": f"C:/Users/example/Thomas/projects/p{n}",
             "name": f"p{n}",
             "request_title": title,
             "entry_path": "index.html",

@@ -10,7 +10,6 @@ for it to be closed or it does not. ``tests/test_turning_browser_off_touches_onl
 with the row off, and by hand the same was done with a real Chromium: one process before Stop, none after, and none after
 the server closed.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

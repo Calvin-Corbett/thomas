@@ -47,7 +47,7 @@ the patch.
 From an **Administrator** PowerShell:
 
 ```powershell
-cd C:\Users\corbe\Thomas
+cd C:\Users\example\Thomas
 .\scripts\cage\provision_cage.ps1 -AgentUser thomas-agent
 ```
 

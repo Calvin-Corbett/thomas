@@ -8043,7 +8043,7 @@ the doc must convey, not the maintainer's specific environment:
 # Before (leaky):
 REQUIRED_AGENTS_SNIPPETS = [
     "Read `WORKTREE_RULES.md` before making edits.",
-    "If no worktree is specified, use `C:\\Users\\corbe\\Thomas` (`master`).",
+    "If no worktree is specified, use `C:\\Users\\example\\Thomas` (`master`).",
     ...,
 ]
 
@@ -8060,7 +8060,7 @@ REQUIRED_AGENTS_SNIPPETS = [
 doc, grep the gate scripts for the same strings:
 
 ```bash
-git grep -l "C:\\\\Users\\\\corbe" scripts/
+git grep -l "C:\\\\Users\\\\example" scripts/
 git grep -l "$LEAK_TOKEN" scripts/forge/gates/
 ```
 
@@ -9079,7 +9079,7 @@ that section's date.
 - **Wire up the OrchestratorBrain → Specialist dispatch (Section 7)** ⭐
   - **Why:** ~5,000 lines of orchestrator/specialist code at
     `thomas/marketplace/orchestrator/` and `thomas/marketplace/specialists/`
-    is registered at boot but **never invoked on the live chat path**.
+    is registered at boot but **not called on the live chat path**.
     The architecture exists; the wiring doesn't. Most aligned path
     forward with the product owner's setup-flow vision (the AI uses tools to do
     things conversationally) is to make the chat-V2 "chat"

@@ -80,7 +80,7 @@ await check('a row names the file, project-relative, and its +/- counts', () => 
   assert.equal(wrote.detail, 'index.html');
   const claude = cards.workRowFace({ kind: 'tool', name: 'Read', text: 'file_path: C:\\proj\\src\\app.js' }, { root: 'C:\\proj' });
   assert.equal(claude.detail, 'src/app.js', 'an absolute path inside the project reads project-relative');
-  const outside = cards.workRowFace({ kind: 'tool', name: 'Read', text: 'file_path: C:\\Users\\x\\Downloads\\notes.txt' }, { root: 'C:\\proj' });
+  const outside = cards.workRowFace({ kind: 'tool', name: 'Read', text: 'file_path: C:\\Users\\example\\Downloads\\notes.txt' }, { root: 'C:\\proj' });
   assert.equal(outside.detail, 'Downloads/notes.txt');
   assert.equal(cards.workRowFace({ kind: 'tool_result', name: 'shell.exec', command: 'npm test', text: '3 passed' }).detail, 'npm test');
 });

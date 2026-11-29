@@ -2,7 +2,7 @@
 
 Observed live on 2026-09-22, on Autopilot: "use self.issues, pick the top issue,
 fix it in your own code". Chat handed off a task whose instructions named
-C:\\Users\\corbe\\Thomas, and the run started in a brand-new empty Build project
+C:\\Users\\example\\Thomas, and the run started in a brand-new empty Build project
 (``~/.thomas/projects/On Autopilot inspect Thomass actual selfissues``). It
 could not reach the code it was asked to fix, a tool call failed, and the card
 ended "the run crashed before finishing ... no files changed".

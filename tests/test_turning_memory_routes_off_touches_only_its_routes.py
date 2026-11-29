@@ -5,7 +5,6 @@ engine the server builds as it starts, under ``thomas/memory``. Chat reads and w
 a route, so off cannot make Thomas forget. A job's memory in Work is a different store again, reached through
 ``/api/work``, and no route here reads it. These tests hold the row's words to that.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

@@ -6,7 +6,7 @@
   `thomas/agent/loop_provider_runtime.py`. `thomas/agent/loop_execution.py` stays the
   import-compatible entry point and drops from 1034 to 790 lines, clearing the
   800-line soft limit and completing Phase 0a of the Praxis plan
-  (`docs/superpowers/specs/2026-09-19-praxis-in-thomas-design.md` §11).
+.
 
   This refactor was performed by a Thomas Build session, driven through the browser
   like any other user, not written by hand. Worth recording because it is the first

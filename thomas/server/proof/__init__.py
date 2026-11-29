@@ -2,10 +2,10 @@
 
 One caller today: :mod:`thomas.server.precard`, which runs it before a Thomas project's card reaches you.
 A second one is not on dev yet -- it is being built in another project's copy: the ratchet's §3 "the proof set"
-(``docs/superpowers/specs/2026-09-23-praxis-ratchet-design.md``) asks for a ``proof_set(changed_files)``
+ asks for a ``proof_set(changed_files)``
 at ``thomas/ratchet/proof.py``, and says of it "has no equivalent in the repo today". This is that
 equivalent, kept out of the card check so the ratchet can call the step instead of writing it again; its
-plan (``docs/superpowers/plans/2026-09-24-praxis-ratchet.md``, Tasks 3-4) now says to call it.
+plan now says to call it.
 Both want the same five things:
 
 * :func:`~thomas.server.proof.selection.select` -- which test files prove a set of changed files, and

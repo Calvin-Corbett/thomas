@@ -4,7 +4,7 @@
 ``thomas/core/journal_lent.py`` the damage it raises. The crash tests run a child Python that is killed with
 ``os._exit`` between steps and inside one, then run it again: the second run must give what an uninterrupted run gives.
 
-Spec: docs/superpowers/specs/2026-11-04-durable-thomas-design.md section 1.
+Spec: the design notes
 """
 
 from __future__ import annotations

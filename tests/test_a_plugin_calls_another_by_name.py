@@ -1,6 +1,6 @@
 """One plugin can call another by a name the kernel holds, so neither imports the other.
 
-Spec: docs/superpowers/specs/2026-10-29-kernel-plugins-fast-checks-design.md section 8. A dependency this way stays
+Spec: the design notes A dependency this way stays
 real and checked: a call nothing provides fails naming the seam, never quietly does nothing.
 """
 

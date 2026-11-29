@@ -13,7 +13,6 @@ tools named for Asset Studio, in ``thomas/marketplace/asset_studio/tools.py``, l
 why the row may not name those modules in ``imports``. Neither reaches this store, on or off, so the words say nothing of
 chat.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

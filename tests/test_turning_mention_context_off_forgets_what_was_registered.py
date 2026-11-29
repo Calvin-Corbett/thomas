@@ -3,7 +3,6 @@
 The routes keep what they are given on a module (``_state``), not on the app. The row builds a new state each time it turns
 on, so a check on what the routes answer after off and on cannot tell whether the stop hook ran. This one reads the module.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

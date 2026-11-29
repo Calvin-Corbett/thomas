@@ -189,7 +189,7 @@ def test_the_boot_check_catches_tests_that_would_import_the_running_thomas(tmp_p
         return CagedResult("ok", 0, f"{green.work / 'thomas' / '__init__.py'}\n", "thomas-agent")
 
     def outside(command: str, *, cwd: str, timeout_s: float) -> CagedResult:
-        return CagedResult("ok", 0, "C:\\Users\\someone\\Thomas\\thomas\\__init__.py\n", "thomas-agent")
+        return CagedResult("ok", 0, "C:\\Users\\example\\Thomas\\thomas\\__init__.py\n", "thomas-agent")
 
     assert boot_check(green, inside) == ""
     assert "not the green" in boot_check(green, outside)

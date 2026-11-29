@@ -9,7 +9,6 @@ server, so ``tests/test_turning_gateway_off_keeps_the_check_of_who_may_call.py``
 ``thomas.server.rows.gateway``. ``thomas.server.routes.gateway.p136_gateway_auth_policy_enforcement`` is the one module the
 server loads whatever the row is doing, so it is not named below.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

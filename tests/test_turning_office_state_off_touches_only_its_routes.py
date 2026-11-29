@@ -5,7 +5,6 @@ The page paints its older tile map only once a read of these routes succeeds, so
 floor plan, and following an agent moves only the tile map. Each of these was seen on the real page, in a real browser,
 pressing the row off and on. These tests hold the row's words to what that showed.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

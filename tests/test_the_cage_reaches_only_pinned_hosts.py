@@ -1,6 +1,6 @@
 """The cage's one way out forwards to pinned hosts and to nothing else.
 
-Project 4b of docs/superpowers/plans/2026-09-22-caged-server.md. The firewall stops
+Project 4b of the design notes The firewall stops
 the cage account reaching anything but loopback; what it may still reach -- the
 model providers, PyPI, npm -- it reaches through a proxy that runs as you, listens
 only on loopback, and tunnels only to hosts in egress.allow, a pin only an

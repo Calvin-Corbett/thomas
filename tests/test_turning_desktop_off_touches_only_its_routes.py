@@ -9,7 +9,6 @@ Two routes launch real programs, ``install`` through a PowerShell call that asks
 ``open-viewer`` through another. Every server this file starts is given a ``Popen`` that refuses those two and records that
 it was asked, so the routes are asked with the real store and nothing on this computer is installed or opened.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

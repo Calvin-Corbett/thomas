@@ -12,7 +12,6 @@ The word ratchet names other things. ``plugins/ratchet.toml`` is a list of files
 ``tests/test_a_ratchet_run_through_off_and_on.py`` holds what happens to a run through off and on, and
 ``tests/test_the_ratchet_in_a_release.py`` what a release shows.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

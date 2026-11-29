@@ -19,7 +19,7 @@ This module fixes that at the source: the final pass's
 pass's findings, which ``ReasoningSpecialist`` reads to build NO read tools
 at all -- only ``send_task`` (level 3+, and only if the first pass has not
 already started something effectful) or nothing. See
-.superpowers/sdd/2026-09-23-thomas-works-on-himself/task-2b-fix-round-2.md.
+the design notes
 """
 
 from __future__ import annotations

@@ -4,7 +4,6 @@ The routes only read what Thomas has recorded about the task each chat is on. Th
 kept in the memory folder, so turning the row off takes the routes away and leaves the record alone. The older full page
 reads these routes for its Current Task box.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

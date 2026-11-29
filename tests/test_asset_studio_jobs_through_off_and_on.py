@@ -6,7 +6,6 @@ looks at the process can see it. The one thing that ends them is the cleanup the
 here is what that cleanup does or leaves undone. That dotted name, and the route module's,
 ``thomas.server.routes.asset_studio_aiohttp``, are how a check of the row finds this file.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

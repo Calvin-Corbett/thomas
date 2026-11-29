@@ -6,7 +6,6 @@ its own, and the release tool is replaced inside it by a stand-in that builds no
 not depend on this checkout. It reads what the window shows: the words, the green ticks and red reasons, the button, the
 answer after a sign-in, and what the section does with the row turned off, counting requests for ten seconds.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

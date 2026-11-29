@@ -9,7 +9,6 @@ The list is now ``thomas/server/rows/default.toml``, inside the package, because
 route carries. Shipping the old folder would have satisfied a check on the bundle and left the copies and the image as
 they were. That name is also how a check finds this file when the list changes.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

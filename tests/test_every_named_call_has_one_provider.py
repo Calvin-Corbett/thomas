@@ -1,6 +1,6 @@
 """Every named call has exactly one provider, and a server will not start without it.
 
-Spec: docs/superpowers/specs/2026-10-29-kernel-plugins-fast-checks-design.md section 8. A named call swaps an import for a
+Spec: the design notes A named call swaps an import for a
 name, so nothing but these tests stands between a provider that was dropped and a call that fails during a turn.
 """
 

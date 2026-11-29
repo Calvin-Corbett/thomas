@@ -26,7 +26,7 @@ _JS_LIBRARY_FILES = frozenset({
 _DISOWNS = re.compile(
     r"\b(?:never|not|no longer)\s+(?:an?\s+|the\s+)?outputs?\b|\b(?:never|do not|don't|must not)\s+create\b", re.I
 )
-# A path on this machine, C:\Users\someone\.codex\auth.json, written with either separator.
+# A path on this machine, C:\Users\example\.codex\auth.json, written with either separator.
 _SEGMENT = r"[^\s\\/`'\"()<>|,;]+"
 _DRIVE_PATH_RE = re.compile(rf"(?<!\w)[A-Za-z]:[\\/](?:{_SEGMENT}[\\/])*({_SEGMENT}\.[A-Za-z0-9]{{1,8}})")
 # Extensions a file a task makes can have, beside the source and data kinds the contract passes in. A path ending in

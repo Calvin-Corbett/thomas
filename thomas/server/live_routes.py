@@ -5,7 +5,6 @@ table beside the frozen one and looks there first. Everything happens inside ``r
 builds the middleware chain, so a plugin's route passes through the same auth, CSRF and rate-limit middleware as any
 other. Proven on aiohttp 3.14.3 before this was written (2026-10-31).
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

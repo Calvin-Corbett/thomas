@@ -254,7 +254,7 @@ Published to GitHub as release v0.19.36: one squashed landing of the private `de
 
 - **A clean clone of `dev` boots and pushes again.** Pushing from a clean tree showed what every dirty working copy had hidden: chat registration failed on `thomas/server/chat_delegation_tool_receipts.py`, which HEAD imported but git never tracked (the server booted with chat degraded and `/api/v2/chat` answering 503), `thomas/server/work_execution_adapter.py` was in the same state, `app_routes_init.py` sat 13 lines over the 1,500-line hard ceiling the push gate enforces, and the feature registry still listed six domain modules deleted weeks ago. Both modules are tracked, the companion route family moved to `thomas/server/app_routes_companion.py` (41 routes register as before), and the registry names only what exists. (`thomas/server/app_routes_companion.py`, `thomas/server/app_routes_init.py`, `thomas/server/chat_delegation_tool_receipts.py`, `thomas/server/work_execution_adapter.py`, `docs/ai/FEATURE_REGISTRY.md`)
 
-- **The README says what Thomas is and everything it can do, and the tree is published.** A second pass names Praxis (the engineering standards private teams keep, applied to AI, for everyone), describes Chat as a dispatcher always ready for the next task, Redesign and UI Edit Mode (Ctrl+Shift) as they work, Work's AI-designed per-job dashboard as the place the work is seen, and the Bible as the ledger of truth that never says "verified working". Release v0.19.36 carries a release note on GitHub, and public `main` is branch-protected: pull request with a review, the two required checks, linear history, signed commits, no force pushes. The repository's front page and its GitHub description were generic and out of date; both now describe the three lanes (Chat, Build, Work), the browser shell, Redesign, the verification contract, the coordination board, and every tool area the running server registers (170 tools), with a plain list of known rough edges. This release lands `dev` on the private remote and on the public repository's `main` as a squashed landing, the way the previous public release was made. (`README.md`)
+- **The README says what Thomas is and everything it can do, and the tree is published.** A second pass names Praxis (the engineering standards private teams keep, applied to AI, for everyone), describes Chat as a dispatcher always ready for the next task, Redesign and UI Edit Mode (Ctrl+Shift) as they work, Work's AI-designed per-job dashboard as the place the work is seen, and the Bible as the ledger of truth that never says "verified working". Release v0.19.36 carries a release note on GitHub, and public `main` is branch-protected: pull request with a review, the two required checks, linear history, signed commits, no force pushes. The repository's front page and its GitHub description were generic and out of date; both now describe the three lanes (Chat, Build, Work), the browser shell, Redesign, the verification contract, the coordination board, and every tool area the running server registers (170 tools), with a plain current-status section. This release lands `dev` on the private remote and on the public repository's `main` as a squashed landing, the way the previous public release was made. (`README.md`)
 
 ### Fixed
 
@@ -1507,7 +1507,7 @@ Published to GitHub as release v0.19.36: one squashed landing of the private `de
   break-glass window): the optional-tool table shrank from 136 entries to 28
   (26 resolving). Those entries were generated in a single burst on
   2026-03-23, have never received a focused commit since, and their 407 tools
-  were never invoked once across 202 MB of real usage in 3,074 files -- while
+  were not called once across 202 MB of real usage in 3,074 files -- while
   a control over those same logs found `read_file` 457 times and `write_file`
   104, so the measurement demonstrably detects a positive. No module was
   deleted by that commit: the code remains on disk and uncommenting restores
@@ -2439,7 +2439,7 @@ Published to GitHub as release v0.19.36: one squashed landing of the private `de
   closure's own catch-up entry.
 - **`plans/thomas/tasks/PRAXIS-PHASE2-BATCH1/status.md` fix wave**,
   responding to the same review
-  (`.superpowers/sdd/2026-08-25-phase2-repairs-batch1/final-review.md`):
+:
   the accepted-risk revocation paragraph now discloses that the same
   breakglass tap it points you to for the graveyard append also adds
   `docs/ops/accepted_risks.json` to the protected-files list, so the
@@ -2448,8 +2448,8 @@ Published to GitHub as release v0.19.36: one squashed landing of the private `de
   cross-contamination with concurrent sessions (three commits carried
   entries for code that had not landed, one commit's own entry landed
   inside a foreign commit) and names a future per-commit-staging practice
-  without building it; and `docs/superpowers/plans/
-  2026-08-25-phase2-repairs-batch1.md:21` is reworded off the owner's name.
+  without building it; and the design notes
+  the design notes:21` is reworded off the owner's name.
 
 ### Fixed (phase 2 repairs batch 1, Task 1, final-review fix wave — a fenced example is not a cadence)
 
@@ -2495,7 +2495,7 @@ Published to GitHub as release v0.19.36: one squashed landing of the private `de
   repo's own phase-2 recon) saw `HTTP_000` on the first two attempts and only
   succeeded at `--max-time 30` -- a working instrument reading as dead, the
   exact misreporting shape this repo tracks
-  (`.superpowers/sdd/2026-08-25-phase2-recon/recon.md` Section 4 #5). The
+. The
   handler now serves an app-scoped, TTL-cached, `generated_at`-stamped report
   and kicks the real generation off in the background, single-flighted so
   concurrent callers never start a second one; a cold start or a failed
@@ -3073,7 +3073,7 @@ Published to GitHub as release v0.19.36: one squashed landing of the private `de
 
 - **M7/Q3: the report tool stops hand-typing derivation's own vocabulary.** `scripts/forge/honesty_shadow_report.py` defined its comparison-scope header and its `contains-tool-role`/`unclassified` reason strings independently of `derive_messages.py`, which owns them -- a drift risk if either side changed the string without the other. Named constants added to `derive_messages.py` (`REASON_CONTAINS_TOOL_ROLE`, `REASON_UNCLASSIFIED`, `SKIP_REASON_COMPACTION_RANGE_UNVERIFIABLE`); the report tool now imports `derive_messages` at module level and builds its header and skip-reason breakdown from those constants and `COMPARISON_SCOPE`, never a hand-typed literal. Also (Q3): the "migrate in-module callers to the public `append_capture_event` alias" follow-up noted in `capture_context.py`'s docstring is now tracked in status.md instead, alongside the two new note-only follow-ups from this review (M4: a 5ms blocking sqlite append on the no-writer path; M6: conftest consolidation across the 5 honesty-spine test files' near-identical fixtures).
 
-- **Docs: the final-review fix wave closes out.** `plans/thomas/tasks/PRAXIS-PHASE13-HONESTY/status.md` rewritten to state the post-fix-wave truth (the compaction bullet, a new deferred-envelope bullet naming `CONTEXT_INJECT`'s unwired state and the other envelope fields this phase did not build, the fork pinned/unpinned inversion fixed, derivation's integrity invariants narrowed to what they actually check, and the M4/M6/Q3 follow-ups) — every claim re-checked against the tree after the code landed, not carried over from before it. `docs/superpowers/plans/2026-08-25-honesty-spine.md`: the four third-person "the owner's .../his ..." references replaced with neutral phrasing (this plan doc is addressed to workers, not to the person who owns the project), and the Task 4 behavior-contract text ("RAISES on seq gaps") corrected to name the two invariants actually enforced (duplicate seq, orphan request_seq) rather than claiming gaplessness.
+- **Docs: the final-review fix wave closes out.** `plans/thomas/tasks/PRAXIS-PHASE13-HONESTY/status.md` rewritten to state the post-fix-wave truth (the compaction bullet, a new deferred-envelope bullet naming `CONTEXT_INJECT`'s unwired state and the other envelope fields this phase did not build, the fork pinned/unpinned inversion fixed, derivation's integrity invariants narrowed to what they actually check, and the M4/M6/Q3 follow-ups) — every claim re-checked against the tree after the code landed, not carried over from before it. the design notes: the four third-person "the owner's .../his ..." references replaced with neutral phrasing (this plan doc is addressed to workers, not to the person who owns the project), and the Task 4 behavior-contract text ("RAISES on seq gaps") corrected to name the two invariants actually enforced (duplicate seq, orphan request_seq) rather than claiming gaplessness.
 
 ### Fixed (honesty-spine Task 4 re-review — when the record cannot be exact, it says so instead of guessing)
 
@@ -6556,7 +6556,7 @@ Published to GitHub as release v0.19.36: one squashed landing of the private `de
 
 - **A deliverable's layout can be wrong only at one width, and the smoke would never know.** `web_artifact_smoke` boots every page at `--window-size=1280,900` and nowhere else, so a page that is right at 1280 and wrong at 390 passes exactly like a page that is right everywhere.
 - Found by hand on a real deliverable. `ledger.html` — a running-balance statement — hid its `Description` **header** at narrow widths while leaving the Description **cells** visible: three headers over four columns, each shifted one place left. `AMOUNT` sat over "Salary", `BALANCE` sat over "+$2,400.00", and the real balance column had no header at all. A financial table labelling a description as an amount is worse than one that is merely cramped. At 1280 it was perfectly aligned.
-- **Deliberately not half-fixed.** Booting a second narrow pass is cheap, but the check that would actually catch this — visible header count versus visible column count — belongs in the in-page probe in `web_artifact_smoke_assets.py`, which another agent is editing. Adding the viewport without the assertion would double the smoke's cost and still find nothing. Recorded as a measured comment at the exact line instead.
+- **Deliberately left for a complete fix.** Booting a second narrow pass is cheap, but the check that would actually catch this — visible header count versus visible column count — belongs in the in-page probe in `web_artifact_smoke_assets.py`, which another agent is editing. Adding the viewport without the assertion would double the smoke's cost and still find nothing. Recorded as a measured comment at the exact line instead.
 - Thomas repaired the deliverable itself in ~20s when shown the symptom; all four headers now align at 1920, 768 and 390, and the ledger's 11-check arithmetic audit still passes.
 - Also checked and **not** a defect: Nova's narrow-width nav strip looked clipped, but it is `overflow-x: auto` and every destination is reachable by scrolling.
 
@@ -8349,7 +8349,7 @@ Security and reliability patch release for runtime protection, gate architecture
 - compatibility: Restored legacy package import surfaces for moved marketplace modules (`channels`, `companion`, `learning`, `nodes`, `observability`, and `policy`), plus server/preferences export shims that newer split modules had stopped exposing.
 - tooling: Replaced the broken `thomas.tools.dep_scanner` monolith stub with a direct compatibility wrapper over the split scanner modules and repaired the malformed `swarm.py` entrypoint path so collection can reach the real runtime regressions again.
 - cross-platform: `agent_preflight.py` now detects OS and uses `.venv/bin/python` on Linux/Mac or `.venv/Scripts/python.exe` on Windows (was Windows-only)
-- cross-platform: `check_worktree_branch_guard.py` now auto-detects worktree paths via `git worktree list --porcelain` instead of hardcoded `C:\Users\corbe\` paths — works on any machine
+- cross-platform: `check_worktree_branch_guard.py` now auto-detects worktree paths via `git worktree list --porcelain` instead of hardcoded `C:\Users\example\` paths — works on any machine
 - safety: Adversarial audit priority matrix updated — all 15 findings now addressed (13 fixed, 2 mitigated)
 - tooling: New `scripts/agent_session_report.py` — generates plain-English reports of what agents changed, what hooks caught, and what needs attention (for non-coders)
 - tooling: New `scripts/agent_briefing.py` — generates task-specific briefings for agents before they start work; auto-detects modules from task description and includes relevant rules, constraints, monolith warnings, and placeholder file warnings

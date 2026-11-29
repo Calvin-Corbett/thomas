@@ -10,7 +10,6 @@ The routes are those of ``thomas.server.rows.discord`` and ``thomas.server.route
 The word channel names other things. ``thomas channels send`` and the webhook senders under ``thomas/marketplace/channels``
 send to Discord without this row, and off does not reach them.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

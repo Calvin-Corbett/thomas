@@ -1,6 +1,5 @@
 # Which plugins a running Thomas loads, in this order. Your own choices sit on top of this, in
 # <data dir>/plugins/choices.json, and only the server writes that file.
-# Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 #
 # It lives inside the package because the package is the one thing every install carries. A release bundle, a Docker
 # image and a pip copy all leave behind what sits beside it, and a server with no list starts with no rows.

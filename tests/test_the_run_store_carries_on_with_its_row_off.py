@@ -5,7 +5,6 @@ read belongs to the server: it opens in ``thomas/server/app_core.py``, chat and 
 and two sweeps in ``thomas/server/app_routes_init.py`` close runs left open. Every test here runs a real server on a real
 store, because a sentence on the Plugins page is only worth what it does there.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

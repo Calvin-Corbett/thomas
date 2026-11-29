@@ -6,7 +6,6 @@ that nothing you normally use changes, and what that one tab reads once it refre
 ask again, which froze a window on the Marketplace, so the walk below counts what the pages ask for as well as what they
 show.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

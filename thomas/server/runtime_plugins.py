@@ -8,7 +8,6 @@ rows after it still load.
 This is a kernel of its own for each app, because every test builds an app and ``get_kernel()`` is one per process. The
 installed-plugin supervisor keeps using that one until a later phase joins the two lists.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

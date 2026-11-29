@@ -1,6 +1,6 @@
 """Plugin manifests name which paths a plugin owns, and which changes can be checked as that plugin alone.
 
-Spec: docs/superpowers/specs/2026-10-29-kernel-plugins-fast-checks-design.md section 1.
+Spec: the design notes
 """
 
 from __future__ import annotations

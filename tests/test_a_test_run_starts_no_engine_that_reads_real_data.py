@@ -6,7 +6,6 @@ that script with the real home folder, which opened your real Work file, and the
 in whichever test happened to be running (2026-11-03: three landings in a row, each naming a different test).
 ``tests/conftest.py`` turns the engine off for every run; a test that wants it sets the switch itself.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

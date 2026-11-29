@@ -1,6 +1,6 @@
 """The Thomas kernel — one host for every plugin surface.
 
-Phase 3.2 of ``docs/superpowers/specs/2026-08-24-praxis-first-design.md``, which
+Phase 3.2 of `the design notes`, which
 recorded the ask that started it: "everything's a plug in, and that's Thomas...
 but I didn't have it actually built correctly."
 

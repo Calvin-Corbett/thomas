@@ -7,7 +7,6 @@ real sound goes over the live websocket. ``tests/web_fixtures/voice_page_fixture
 for Voice Studio's live listening, and replaces the two things a headless browser cannot do, the browser's voice and
 playing a sound, with recorders that the tests read back.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

@@ -5,7 +5,6 @@ each request, from the models slot, and keeps nothing running between requests. 
 in your browser, not by this route, so off cannot take a title away. Off takes only the asking: the sidebar keeps the
 names it had.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

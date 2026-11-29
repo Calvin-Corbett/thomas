@@ -6,7 +6,6 @@ row live in ``thomas/server/rows/default.toml``, and each sentence of them names
 The row is ``thomas.server.rows.windows`` and its code is ``thomas.server.window_records``, and those names are how a
 check finds this file when either changes.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

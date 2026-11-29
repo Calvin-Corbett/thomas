@@ -12,7 +12,6 @@ What you see in the window with the row off is shown in a real browser by
 ``036_workbench_editors_08.js``, ``025_module_system_command_center_01.js`` and ``marketplace_kernel.js``, and those names
 are how a check finds those files when one of them changes.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

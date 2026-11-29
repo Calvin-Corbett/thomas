@@ -1,6 +1,6 @@
 """An incident may end in a practice or an owned risk -- never a shrug.
 
-Pins the closure gate's contract (spec: docs/superpowers/plans/2026-08-25-
+Pins the closure gate's contract (spec: the design notes
 forging-loop.md, Task 2; scripts/forge/gates/problem_closure_gate.py):
 
   * a Task Problems entry or a PROBLEM.md header reaching `status=resolved`

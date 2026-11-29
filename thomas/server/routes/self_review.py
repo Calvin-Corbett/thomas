@@ -10,7 +10,7 @@ cached, stamped report (or an honest "generating"/"error" status) from an
 app-scoped TTL cache and kicks the real generation off in the background,
 single-flighted so concurrent callers never start a second one. A caller with
 an ordinary timeout used to see this as down (HTTP_000) instead of slow — see
-`.superpowers/sdd/2026-08-25-phase2-recon/recon.md` Section 4 #5. A successful
+the design notes #5. A successful
 generation still saves a copy to runtime/logs/self_review.md so improvement
 passes start from evidence.
 """

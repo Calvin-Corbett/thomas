@@ -24,7 +24,7 @@ def _ids(text: str, ws: Path) -> list[str]:
 
 def test_a_windows_path_is_not_an_output_and_its_name_is_not_a_bare_mention(tmp_path: Path) -> None:
     text = (
-        "You signed in to Codex again (C:\\Users\\someone\\.codex\\auth.json, written 19:51). "
+        "You signed in to Codex again (C:\\Users\\example\\.codex\\auth.json, written 19:51). "
         "Import the live login, and never touch the Codex auth.json itself. "
         "Write the change up in notes/signin.md."
     )

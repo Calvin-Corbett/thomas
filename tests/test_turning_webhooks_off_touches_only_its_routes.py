@@ -10,7 +10,6 @@ The row's words claim receiving and recording, and tests here hold them to that:
 delivery is recorded as failed and answers 500, because ``PersistenceEngine`` has no way to take the goal it asks for, and
 every management route answers 503 until ``THOMAS_WEBHOOK_ADMIN_TOKEN`` is set.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

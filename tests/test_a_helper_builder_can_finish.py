@@ -5,7 +5,7 @@ to make sub agents to help as well and it all be corrdinated with rpaxis" and, l
 "make thomas split the game into multiple builders."
 
 Live evidence: team_ff3f53f899224d7b905fa5f4fdd7aec5 (project pokemon,
-C:\\Users\\corbe\\.thomas\\projects\\pokemon) started four children with `task.team`;
+C:\\Users\\example\\.thomas\\projects\\pokemon) started four children with `task.team`;
 two of four failed. Neither was a model mistake -- both were the finish-check
 machinery:
 

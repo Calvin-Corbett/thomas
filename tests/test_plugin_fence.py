@@ -1,6 +1,6 @@
 """The fence: a carved plugin imports only the kernel, its own code and its declared needs.
 
-Spec: docs/superpowers/specs/2026-10-29-kernel-plugins-fast-checks-design.md section 2.
+Spec: the design notes
 """
 
 from __future__ import annotations

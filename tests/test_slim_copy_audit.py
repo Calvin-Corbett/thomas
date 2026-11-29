@@ -1,6 +1,6 @@
 """A slim proof copy's miss detector logs reads of tracked files the copy left out.
 
-Spec: docs/superpowers/specs/2026-10-29-kernel-plugins-fast-checks-design.md section 3 (Misses): a miss voids the
+Spec: the design notes (Misses): a miss voids the
 scoped run, it never becomes a failure that dev shares and that gets excused.
 """
 

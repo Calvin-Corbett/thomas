@@ -9,7 +9,6 @@ The page's code is ``041_model_setup_settings_02.js`` and ``042_model_setup_sett
 first. It calls ``thomas.server.routes.asset_studio_aiohttp``. Those names are how a check finds this file when one of
 them changes.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

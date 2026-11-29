@@ -9,7 +9,6 @@ routes through ``thomas/server/canvas_studio_shared.py`` and not through the rou
 Each sentence of the row's words was also checked once in a browser against a real server, with this row pressed off and
 on. A test here cannot hold what a page paints.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

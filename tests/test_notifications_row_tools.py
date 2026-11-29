@@ -5,7 +5,6 @@
 before the scope, the disk or SQLite is reached. ``thomas.server.rows.notifications`` builds the scope for the real
 tools, from the memory folder of the server.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

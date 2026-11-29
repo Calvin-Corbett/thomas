@@ -2,4 +2,4 @@
 
 **User preferences persistence and API** | tier: core | health: yellow
 Allowed imports: core
-Known debt: store.py exceeds 920 lines
+Large files to split when touched: store.py exceeds 920 lines

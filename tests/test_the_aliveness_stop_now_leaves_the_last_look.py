@@ -5,7 +5,6 @@ while a look is partway through, Stop now makes the row read off with that look 
 itself and may still write down what it found, and a look that has ended leaves no thread. ``thomas.server.rows.aliveness``
 is the plugin and ``thomas.core.aliveness`` is the loop it stops.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

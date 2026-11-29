@@ -7,7 +7,6 @@ the row off at the start, then on, then off again: a path that is not the gatewa
 points, and every route of the gateway is refused with no token while the row is on, apart from the two that report the
 policy and hold no secret. The row's own code is ``thomas/server/rows/gateway.py``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

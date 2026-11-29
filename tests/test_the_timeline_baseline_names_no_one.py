@@ -86,7 +86,7 @@ def tree(tmp_path: Path) -> SimpleNamespace:
     (cage / "outbox" / f"{sid}.verdict.json").write_text(json.dumps(verdict), encoding="utf-8")
     (cage / "promoter").mkdir()
     (cage / "promoter" / "promoter.log").write_text(
-        "2026-10-09 13:00:00,000 pid=1 promoter started for C:\\Users\\someone\\Thomas\n", encoding="utf-8"
+        "2026-10-09 13:00:00,000 pid=1 promoter started for C:\\Users\\example\\Thomas\n", encoding="utf-8"
     )
     looks = cage / "claude" / "projects" / f"C--g-green-work-{EXEC}"
     looks.mkdir(parents=True)

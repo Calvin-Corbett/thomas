@@ -7,7 +7,7 @@ nothing more -- it cannot tell "never used" from "deliberately killed".
 ``dead_ref_gate.py`` is that distinction, made enforceable.
 
 Five contracts pinned here (plan:
-docs/superpowers/plans/2026-08-24-graveyard-with-teeth.md, Task 4):
+the design notes, Task 4):
 
 1. a dead branch name refused on a create-push (remote sha1 all zeros).
 2. an alive (never-recorded) branch name passes.

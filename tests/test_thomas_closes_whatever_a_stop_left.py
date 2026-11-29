@@ -3,7 +3,6 @@
 ``asyncio.run`` cancels every task left and waits with no limit, so one that ignores being cancelled kept the process open
 with its port already closed: the lock stayed, and a restart that had been asked for never happened.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

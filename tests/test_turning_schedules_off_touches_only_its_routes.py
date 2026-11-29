@@ -11,7 +11,6 @@ The word schedule names other things. ``/api/mission/*`` and the job queue the S
 own, so off does not reach it. These tests hold the row's words to all of that, with
 ``tests/test_scheduled_tasks_through_off_and_on.py``, which keeps what happens to a task and to a row that fails.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

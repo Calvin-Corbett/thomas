@@ -11,7 +11,6 @@ The row writes two app keys, which is why it is written with the view and tested
 Each server in this file that a test builds itself is built in the test, never in a module-scoped fixture: a home of
 its own for each test comes from a function-scoped fixture in ``tests/conftest_factories.py``.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

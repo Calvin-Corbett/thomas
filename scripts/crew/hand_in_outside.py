@@ -6,7 +6,7 @@
 Without ``--drop`` it only prints what it would hand in. With ``--drop`` it writes one ``self-outside-...`` folder into
 the promoter's inbox, which the promoter checks, shows you as a card, and lands only when you sign. The default inbox is
 the real one (``$THOMAS_CAGE_ROOT``, else ``C:\\ProgramData\\ThomasCage``); a test always passes ``--inbox``.
-See docs/superpowers/plans/2026-11-03-handing-an-outside-agents-work-to-thomas.md.
+See the design notes
 """
 
 from __future__ import annotations

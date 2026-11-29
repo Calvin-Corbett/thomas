@@ -9,7 +9,6 @@ records through a route of its own, so turning this off does not reach it. The r
 The word observability also names ``thomas/observability`` and ``thomas/marketplace/observability``, which keep run
 records and have nothing to do with these routes.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations

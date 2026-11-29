@@ -48,7 +48,6 @@ off never imports it, so the file holds the row and nothing else, and the code t
   log it and then raise.
 
 ``tests/test_every_row_keeps_its_promises.py`` holds every row to this, and refuses a row for what stays in the shell.
-``docs/superpowers/plans/2026-10-31-moving-a-feature-into-a-row.md`` is how a family in the shell becomes a row.
+`the design notes` is how a family in the shell becomes a row.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """

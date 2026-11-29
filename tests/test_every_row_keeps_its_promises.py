@@ -10,7 +10,6 @@ file changing. That name is also how a check finds this file, because no row's m
 
 ``thomas/server/rows/__init__.py`` says how to write a row.
 
-Spec: docs/superpowers/specs/2026-10-31-cordis-foundation-design.md
 """
 
 from __future__ import annotations
